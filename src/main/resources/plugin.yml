@@ -1,14 +1,12 @@
 name: mcMMO
 version: ${project.version}
 description: >
-    The goal of mcMMO is to take core Minecraft game mechanics and expand them into
-    add an extensive and quality RPG experience. Everything in mcMMO has been carefully
-    thought out and is constantly being improved upon. Currently, mcMMO adds thirteen
-    unique skills to train and level in. Each of these skills is highly customizable
-    through our configuration files, allowing server admins to tweak mcMMO to best suit
-    the needs of his or her server. Know that the mcMMO team is dedicated to providing
-    an ever-evolving experience, and that we carefully read all feedback and bug reports
-    in order to evaluate and balance the mechanics of mcMMO in every update.
+    O objetivo do mcMMO é expandir as mecânicas principais do Minecraft e transformá-las
+    em uma experiência de RPG completa e de qualidade. As habilidades podem ser treinadas
+    e evoluídas, e são altamente configuráveis pelos arquivos do plugin, permitindo que
+    a equipe do servidor ajuste o mcMMO às necessidades da comunidade. O projeto busca
+    aprimorar continuamente a experiência e considera sugestões e relatos de problemas
+    para avaliar e equilibrar as mecânicas em cada atualização.
 
 author: nossr50
 authors: [ GJ, NuclearW, bm01, Glitchfinder, TfT_02, t00thpick1, Riking, electronicboy, kashike ]
@@ -17,170 +15,170 @@ main: com.gmail.nossr50.mcMMO
 softdepend: [ WorldGuard, CombatTag, HealthBar, PlaceholderAPI, ViaVersion ]
 load: POSTWORLD
 folia-supported: true
-api-version: 1.20.5
+api-version: '1.21'
 
 commands:
     mmoxpbar:
         aliases: xpbarsettings
-        description: Change XP bar settings
+        description: Altera as configurações da barra de XP
     mmodebug:
         aliases: [ mcmmodebugmode ]
-        description: Toggles a debug mode which will print useful information to chat
+        description: Ativa ou desativa o modo de depuração, que exibe informações úteis no chat
     mmoinfo:
         aliases: [ mcinfo ]
-        description: Info pages for mcMMO
+        description: Exibe páginas de informações do mcMMO
         permission: mcmmo.commands.mmoinfo
     xprate:
         aliases: [ mcxprate ]
-        description: View or modify the xp rate or start an event
+        description: Consulta ou altera o multiplicador de XP e inicia eventos
         permission: mcmmo.commands.xprate
     mcmmo:
-        description: Shows a brief mod description
+        description: Exibe uma breve descrição do plugin
         permission: mcmmo.commands.mcmmo
     mctop:
-        description: Show mcMMO leader boards
+        description: Exibe as classificações do mcMMO
         permission: mcmmo.commands.mctop
     mcrank:
-        description: Show mcMMO ranking for a player
+        description: Exibe a posição de um jogador no ranking do mcMMO
         permission: mcmmo.commands.mcrank
     addxp:
-        description: Add mcMMO XP to a user
+        description: Adiciona XP do mcMMO a um jogador
         permission: mcmmo.commands.addxp
     addlevels:
-        description: Add mcMMO levels to a user
+        description: Adiciona níveis do mcMMO a um jogador
         permission: mcmmo.commands.addlevels
     mcability:
-        description: Toggle whether abilities get readied on right click
+        description: Alterna a preparação de habilidades ao clicar com o botão direito
         permission: mcmmo.commands.mcability
     mcrefresh:
-        description: Refresh all cooldowns for mcMMO
+        description: Redefine os tempos de recarga do mcMMO
         permission: mcmmo.commands.mcrefresh
     mccooldown:
-        description: Show the cooldowns on all your mcMMO abilities
+        description: Exibe os tempos de recarga de todas as suas habilidades do mcMMO
         aliases: [ mccooldowns ]
         permission: mcmmo.commands.mccooldown
     mcchatspy:
-        description: Toggle mcMMO Party Chat spying on/off
+        description: Ativa ou desativa a espionagem do chat de grupos do mcMMO
         permission: mcmmo.commands.mcchatspy
     mcgod:
-        description: Toggle mcMMO god-mode on/off
+        description: Ativa ou desativa o modo invulnerável do mcMMO
         permission: mcmmo.commands.mcgod
     mcstats:
         aliases: [ stats ]
-        description: Shows your mcMMO stats and xp
+        description: Exibe seus atributos e XP do mcMMO
         permission: mcmmo.commands.mcstats
     mcremove:
-        description: Remove a user from the database
+        description: Remove um jogador do banco de dados
         permission: mcmmo.commands.mcremove
     mmoedit:
-        description: Edit the mcMMO skill values for a user
+        description: Edita os valores das habilidades de um jogador
         permission: mcmmo.commands.mmoedit
     ptp:
-        description: Teleport to a party member
+        description: Teletransporta você até um membro do seu grupo
         permission: mcmmo.commands.ptp
     party:
-        description: Create/join a party
+        description: Cria um grupo ou entra em um grupo existente
         permission: mcmmo.commands.party
     inspect:
         aliases: [ mcinspect, mmoinspect ]
-        description: View detailed mcMMO info on another player
+        description: Exibe informações detalhadas do mcMMO sobre outro jogador
         permission: mcmmo.commands.inspect
     mmoshowdb:
-        description: Show the name of the current database type (for later use with /mmoupdate)
+        description: Exibe o tipo de banco de dados atual (para uso posterior com /mmoupdate)
         permission: mcmmo.commands.mmoshowdb
     mcconvert:
-        description: Convert between different database and formula types
+        description: Converte entre diferentes tipos de banco de dados e fórmulas
         permission: mcmmo.commands.mcconvert
     partychat:
         aliases: [ pc, p ]
-        description: Toggle Party chat or send party chat messages
+        description: Alterna o chat do grupo ou envia mensagens para ele
         permission: mcmmo.chat.partychat
     skillreset:
-        description: Reset the level of one or all of your skills
+        description: Redefine o nível de uma ou de todas as suas habilidades
         permission: mcmmo.commands.skillreset
     excavation:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.excavation
     herbalism:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.herbalism
     mining:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.mining
     woodcutting:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.woodcutting
     axes:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.axes
     archery:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.archery
     crossbows:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.crossbows
     swords:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.swords
     taming:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.taming
     tridents:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.tridents
     unarmed:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.unarmed
     acrobatics:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.acrobatics
     repair:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.repair
     fishing:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.fishing
     smelting:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.smelting
     spears:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.spears
     alchemy:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.alchemy
     salvage:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.salvage
     maces:
-        description: Detailed mcMMO skill info
+        description: Exibe informações detalhadas sobre a habilidade do mcMMO
         permission: mcmmo.commands.maces
     mmopower:
-        description: Shows skill mastery and power level info
+        description: Exibe informações sobre maestria das habilidades e nível de poder
         permission: mcmmo.commands.mmopower
         aliases: [ mmopowerlevel, powerlevel ]
     adminchat:
         aliases: [ ac, a ]
-        description: Toggle Admin chat or send admin chat messages
+        description: Alterna o chat da administração ou envia mensagens para ele
         permission: mcmmo.chat.adminchat
     mcpurge:
-        description: Purge users with 0 powerlevel and/or who haven't connected in several months from the server DB.
+        description: Remove do banco de dados jogadores com nível de poder 0 e/ou que não se conectam há vários meses.
         permission: mcmmo.commands.mcpurge
     mcnotify:
         aliases: [ notify ]
-        description: Toggle mcMMO abilities chat display notifications on/off
+        description: Ativa ou desativa as notificações de habilidades do mcMMO no chat
         permission: mcmmo.commands.mcnotify
     mclevelupsound:
         aliases: [ levelupsound ]
-        description: Toggle the mcMMO level-up sound on/off
+        description: Ativa ou desativa o som de subida de nível do mcMMO
         permission: mcmmo.commands.mclevelupsound
     mcscoreboard:
         aliases: [ mcsb ]
-        description: Manage your mcMMO Scoreboard
+        description: Gerencia o placar do mcMMO
         permission: mcmmo.commands.mcscoreboard
     mcmmoreloadlocale:
         aliases: [ mcreloadlocale ]
-        description: Reloads locale
+        description: Recarrega o idioma do mcMMO
         permission: mcmmo.commands.reloadlocale
 permissions:
     #mcmmo.defaults is the intended default permission, give this to your players for the intended experience
