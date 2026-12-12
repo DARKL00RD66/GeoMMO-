@@ -21,7 +21,7 @@ Test tags are excluded through `surefire.excludedGroups` in `pom.xml` (default `
 
 - `docker`: `SQLDatabaseManagerTest` and `LeaderboardPlaceholderSqlIntegrationTest` (Testcontainers MySQL 8.0 and MariaDB 10.11, started once per JVM by `SharedSqlContainers`), plus `FlatFileDatabaseManagerTest`, which needs no Docker but carries the tag. Plain `mvn test` never runs it: use `-Psql-tests` when touching FlatFile code.
 - `stress`: `McMMORegionBackupStoreStressTest`.
-- CI (`.github/workflows/maven.yml`) runs `mvn verify -B -Psql-tests` on JDK 17, only when `src/**`, `pom.xml` or the workflow changes. It is a backstop, not a substitute for running the Docker suites locally.
+- CI (`.github/workflows/maven.yml`) runs `mvn verify -B -Psql-tests` on JDK 21, only when `src/**`, `pom.xml` or the workflow changes. It is a backstop, not a substitute for running the Docker suites locally.
 - Stack traces are already untrimmed (`trimStackTrace=false` in `pom.xml`).
 
 Deploy locally: copy `target/mcMMO.jar` into a Spigot/Paper server's `plugins/` directory and restart.
@@ -89,13 +89,13 @@ mcMMO is highly configurable with many off-by-default features (scoreboards, har
 
 | Dimension | Value |
 |-----------|-------|
-| Platforms | Spigot, Paper, Folia (`folia-supported: true` in `plugin.yml`) |
-| Minecraft versions | 1.20.5 to latest (`api-version: 1.20.5`) |
-| Compile API | `spigot-api` 1.20.5 (`spigot.version` in `pom.xml`) |
-| Java | 17 (moving to 25) |
-| API preference | Spigot API for compatibility; Paper API only when explicitly needed |
+| Platforms | Paper 1.21.11 (Folia support flag retained; runtime compatibility must be verified) |
+| Minecraft versions | 1.21.11 (`api-version: '1.21'`) |
+| Compile API | `paper-api` 1.21.11 (`paper.version` in `pom.xml`) |
+| Java | 21 |
+| API preference | Paper API for the 1.21.11 target; avoid Paper-only calls unless required |
 
-Anything added to Bukkit after 1.20.5 does not exist at compile time. Reach it through reflection or the utilities below, and gate version-specific behavior with `mcMMO.getMinecraftGameVersion().isAtLeast(major, minor, patch)`.
+Anything added to Bukkit after 1.21.11 does not exist at compile time. Reach it through reflection or the utilities below, and gate version-specific behavior with `mcMMO.getMinecraftGameVersion().isAtLeast(major, minor, patch)`.
 
 ### Version-Compatibility Utilities
 
