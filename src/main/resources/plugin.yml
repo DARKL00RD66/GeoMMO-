@@ -1003,9 +1003,9 @@ permissions:
             mcmmo.commands.mcconvert.database: true
             mcmmo.commands.mcconvert.experience: true
     mcmmo.commands.mcconvert.database:
-        description: Permite usar o comando /mcconvert para databases.
+        description: Permite usar o comando /mcconvert para bancos de dados.
     mcmmo.commands.mcconvert.experience:
-        description: Permite usar o comando /mcconvert para experience.
+        description: Permite usar o comando /mcconvert para experiência.
     mcmmo.commands.mccooldown:
         description: Permite usar o comando /mccooldowns.
     mcmmo.commands.mcgod:
@@ -1190,7 +1190,7 @@ permissions:
     mcmmo.commands.party.invite:
         description: Permite usar o comando /party invite.
     mcmmo.commands.party.itemshare:
-        description: Permite usar o comando /party itenshare.
+        description: Permite usar o comando /party itemshare.
     mcmmo.commands.party.join:
         description: Permite usar o comando /party join.
     mcmmo.commands.party.kick:
@@ -1333,43 +1333,43 @@ permissions:
     mcmmo.commands.skillreset.others:
         description: Permite usar o comando /skillreset para outros jogadores.
     mcmmo.commands.skillreset.others.acrobatics:
-        description: Permite usar o comando /skillreset para Acrobacia for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Acrobacia.
     mcmmo.commands.skillreset.others.alchemy:
-        description: Permite usar o comando /skillreset para Alquimia for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Alquimia.
     mcmmo.commands.skillreset.others.archery:
-        description: Permite usar o comando /skillreset para Arquearia for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Arquearia.
     mcmmo.commands.skillreset.others.axes:
-        description: Permite usar o comando /skillreset para Machados for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Machados.
     mcmmo.commands.skillreset.others.excavation:
-        description: Permite usar o comando /skillreset para Escavação for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Escavação.
     mcmmo.commands.skillreset.others.fishing:
-        description: Permite usar o comando /skillreset para Pesca for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Pesca.
     mcmmo.commands.skillreset.others.herbalism:
-        description: Permite usar o comando /skillreset para Herbalismo for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Herbalismo.
     mcmmo.commands.skillreset.others.mining:
-        description: Permite usar o comando /skillreset para Mineração for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Mineração.
     mcmmo.commands.skillreset.others.repair:
-        description: Permite usar o comando /skillreset para Reparação for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Reparação.
     mcmmo.commands.skillreset.others.salvage:
-        description: Permite usar o comando /skillreset para Recuperação for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Recuperação.
     mcmmo.commands.skillreset.others.smelting:
-        description: Permite usar o comando /skillreset para Fundição for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Fundição.
     mcmmo.commands.skillreset.others.spears:
-        description: Permite usar o comando /skillreset para Lanças for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Lanças.
     mcmmo.commands.skillreset.others.swords:
-        description: Permite usar o comando /skillreset para Espadas for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Espadas.
     mcmmo.commands.skillreset.others.taming:
-        description: Permite usar o comando /skillreset para Domesticação for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Domesticação.
     mcmmo.commands.skillreset.others.unarmed:
-        description: Permite usar o comando /skillreset para Combate Desarmado for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Combate Desarmado.
     mcmmo.commands.skillreset.others.woodcutting:
-        description: Permite usar o comando /skillreset para Lenhador for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Lenhador.
     mcmmo.commands.skillreset.others.crossbows:
-        description: Permite usar o comando /skillreset para Bestas for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Bestas.
     mcmmo.commands.skillreset.others.tridents:
-        description: Permite usar o comando /skillreset para Tridentes for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Tridentes.
     mcmmo.commands.skillreset.others.maces:
-        description: Permite usar o comando /skillreset para Maças for outros jogadores.
+        description: Permite usar o comando /skillreset para outros jogadores na habilidade Maças.
     mcmmo.commands.skillreset.repair:
         description: Permite usar o comando /skillreset para Reparação.
     mcmmo.commands.skillreset.salvage:
@@ -2434,4 +2434,4 @@ permissions:
             mcmmo.commands.woodcutting: true
     mcmmo.showversion:
         default: true
-        description: Show mcMMO version number in /mcmmo and motd
+        description: Exibe a versão do mcMMO no comando /mcmmo e na mensagem do dia do servidor.
