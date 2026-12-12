@@ -220,12 +220,12 @@ permissions:
         description: Anuncia no chat as conquistas do jogador ao atingir determinados marcos de nível.
     mcmmo.ability.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.ability.
+        description: Inclui todas as permissões de habilidades do mcMMO.
         children:
             mcmmo.ability.all: true
     mcmmo.ability.all:
         default: false
-        description: Inclui todas as permissões de mcmmo.ability.
+        description: Inclui todas as permissões de habilidades do mcMMO.
         children:
             mcmmo.ability.acrobatics.all: true
             mcmmo.ability.alchemy.all: true
@@ -290,7 +290,7 @@ permissions:
     mcmmo.ability.archery.explosiveshot:
         description: Permite usar a habilidade Disparo Explosivo super para Arquearia.
     mcmmo.ability.archery.archerylimitbreak:
-        description: Adiciona dano a bows.
+        description: Adiciona dano a arcos.
     mcmmo.ability.archery.skillshot:
         description: Permite causar dano adicional com a habilidade Arquearia Tiro Certeiro.
     mcmmo.ability.archery.daze:
@@ -312,7 +312,7 @@ permissions:
             mcmmo.ability.axes.skullsplitter: true
             mcmmo.ability.axes.axeslimitbreak: true
     mcmmo.ability.axes.axeslimitbreak:
-        description: Adiciona dano a axes.
+        description: Adiciona dano a Machados.
     mcmmo.ability.axes.axemastery:
         description: Permite causar dano adicional com Machados.
     mcmmo.ability.axes.criticalstrikes:
@@ -334,7 +334,7 @@ permissions:
             mcmmo.ability.crossbows.poweredshot: true
             mcmmo.ability.crossbows.crossbowslimitbreak: true
     mcmmo.ability.crossbows.crossbowslimitbreak:
-        description: Adiciona dano a crossbows.
+        description: Adiciona dano a Bestas.
     mcmmo.ability.crossbows.trickshot:
         description: Permite usar a habilidade Tiro Mirabolante.
     mcmmo.ability.crossbows.poweredshot:
@@ -513,11 +513,11 @@ permissions:
     mcmmo.ability.mining.blastmining.demolitionsexpertise:
         description: Permite usar a habilidade Especialista em Demolição.
     mcmmo.ability.mining.blastmining.detonate:
-        description: Permite for remote TNT detonation.
+        description: Permite for detonação remota de TNT.
     mcmmo.ability.mining.motherlode:
-        description: Permite usar a habilidade secundária mother lode.
+        description: Permite usar a habilidade secundária moutros lode.
     mcmmo.ability.mining.doubledrops:
-        description: Permite obter itens em dobro ao realizar a atividade: mining.
+        description: Permite obter itens em dobro ao realizar a atividade: Mineração.
     mcmmo.ability.mining.superbreaker:
         description: Permite usar a habilidade Super Quebra.
     mcmmo.ability.repair.*:
@@ -548,35 +548,35 @@ permissions:
     mcmmo.ability.repair.arcaneforging:
         description: Permite usar a habilidade Forja Arcana.
     mcmmo.ability.repair.armorrepair:
-        description: Permite reparar armor.
+        description: Permite reparar armaduras.
     mcmmo.ability.repair.netheriterepair:
-        description: Permite reparar Netherita tools & armor.
+        description: Permite reparar armaduras de Netherita ferramentas e.
     mcmmo.ability.repair.diamondrepair:
-        description: Permite reparar diamante tools & armor.
+        description: Permite reparar armaduras de diamante ferramentas e.
     mcmmo.ability.repair.copperrepair:
-        description: Permite reparar cobre tools & armor.
+        description: Permite reparar armaduras de cobre ferramentas e.
     mcmmo.ability.repair.goldrepair:
-        description: Permite reparar ouro tools & armor.
+        description: Permite reparar armaduras de ouro ferramentas e.
     mcmmo.ability.repair.ironrepair:
-        description: Permite reparar ferro tools & armor.
+        description: Permite reparar armaduras de ferro ferramentas e.
     mcmmo.ability.repair.leatherrepair:
-        description: Permite reparar couro armor.
+        description: Permite reparar armaduras de couro.
     mcmmo.ability.repair.othermaterialrepair:
-        description: Permite reparar itens of material type OTHER.
+        description: Permite reparar itens of material type outros.
     mcmmo.ability.repair.otherrepair:
-        description: Permite reparar itens of type OTHER.
+        description: Permite reparar itens of type outros.
     mcmmo.ability.repair.superrepair:
-        description: Permite access to Super Reparo bonus.
+        description: Permite acessar Super Reparo bonus.
     mcmmo.ability.repair.repairmastery:
-        description: Permite access to Maestria em Reparação.
+        description: Permite acessar Maestria em Reparação.
     mcmmo.ability.repair.stonerepair:
-        description: Permite reparar pedra tools.
+        description: Permite reparar pedra ferramentas.
     mcmmo.ability.repair.stringrepair:
         description: Permite reparar arco and vara de pesca.
     mcmmo.ability.repair.toolrepair:
-        description: Permite reparar tools.
+        description: Permite reparar ferramentas.
     mcmmo.ability.repair.woodrepair:
-        description: Permite reparar madeira tools.
+        description: Permite reparar madeira ferramentas.
     mcmmo.ability.salvage.*:
         default: false
         description: Permite usar todas as habilidades de Recuperação.
@@ -605,31 +605,31 @@ permissions:
     mcmmo.ability.salvage.arcanesalvage:
         description: Permite usar a habilidade Recuperação Arcana.
     mcmmo.ability.salvage.armorsalvage:
-        description: Permite recuperar armor.
+        description: Permite recuperar armaduras.
     mcmmo.ability.salvage.netheritesalvage:
-        description: Permite recuperar Netherita tools & armor.
+        description: Permite recuperar armaduras de Netherita ferramentas e.
     mcmmo.ability.salvage.diamondsalvage:
-        description: Permite recuperar diamante tools & armor.
+        description: Permite recuperar armaduras de diamante ferramentas e.
     mcmmo.ability.salvage.goldsalvage:
-        description: Permite recuperar ouro tools & armor.
+        description: Permite recuperar armaduras de ouro ferramentas e.
     mcmmo.ability.salvage.coppersalvage:
-        description: Permite recuperar cobre tools & armor.
+        description: Permite recuperar armaduras de cobre ferramentas e.
     mcmmo.ability.salvage.ironsalvage:
-        description: Permite recuperar ferro tools & armor.
+        description: Permite recuperar armaduras de ferro ferramentas e.
     mcmmo.ability.salvage.leathersalvage:
-        description: Permite recuperar couro armor.
+        description: Permite recuperar armaduras de couro.
     mcmmo.ability.salvage.othermaterialsalvage:
-        description: Permite recuperar itens of material type OTHER.
+        description: Permite recuperar itens of material type outros.
     mcmmo.ability.salvage.othersalvage:
-        description: Permite recuperar itens of type OTHER.
+        description: Permite recuperar itens of type outros.
     mcmmo.ability.salvage.stonesalvage:
-        description: Permite recuperar pedra tools.
+        description: Permite recuperar pedra ferramentas.
     mcmmo.ability.salvage.stringsalvage:
         description: Permite recuperar arco and vara de pesca.
     mcmmo.ability.salvage.toolsalvage:
-        description: Permite recuperar tools.
+        description: Permite recuperar ferramentas.
     mcmmo.ability.salvage.woodsalvage:
-        description: Permite recuperar madeira tools.
+        description: Permite recuperar madeira ferramentas.
     mcmmo.ability.smelting.*:
         default: false
         description: Permite usar todas as habilidades de Fundição.
@@ -662,7 +662,7 @@ permissions:
             mcmmo.ability.spears.momentum: true
             mcmmo.ability.spears.spearmastery: true
     mcmmo.ability.spears.spearslimitbreak:
-        description: Adiciona dano a spears.
+        description: Adiciona dano a Lanças.
     mcmmo.ability.spears.momentum:
         description: Permite usar a habilidade Impulso com Lanças.
     mcmmo.ability.spears.spearmastery:
@@ -681,9 +681,9 @@ permissions:
             mcmmo.ability.swords.serratedstrikes: true
             mcmmo.ability.swords.swordslimitbreak: true
     mcmmo.ability.swords.stab:
-        description: Adiciona dano a swords.
+        description: Adiciona dano a Espadas.
     mcmmo.ability.swords.swordslimitbreak:
-        description: Adiciona dano a swords.
+        description: Adiciona dano a Espadas.
     mcmmo.ability.swords.rupture:
         description: Permite usar a habilidade Sangramento.
     mcmmo.ability.swords.counterattack:
@@ -716,7 +716,7 @@ permissions:
         children:
             mcmmo.ability.taming.callofthewild: true
     mcmmo.ability.taming.callofthewild:
-        description: Permite access to the Chamado da Natureza abilities.
+        description: Permite acessar Chamado da Natureza habilidades.
         children:
             mcmmo.ability.taming.callofthewild.horse: true
             mcmmo.ability.taming.callofthewild.ocelot: true
@@ -754,9 +754,9 @@ permissions:
             mcmmo.ability.tridents.impale: true
             mcmmo.ability.tridents.tridentslimitbreak: true
     mcmmo.ability.tridents.impale:
-        description: Permite usar a habilidade tridents Empalar.
+        description: Permite usar a habilidade Tridentes Empalar.
     mcmmo.ability.tridents.tridentslimitbreak:
-        description: Adiciona dano a tridents.
+        description: Adiciona dano a Tridentes.
     mcmmo.ability.unarmed.*:
         default: false
         description: Permite usar todas as habilidades de Combate Desarmado.
@@ -773,7 +773,7 @@ permissions:
             mcmmo.ability.unarmed.irongrip: true
             mcmmo.ability.unarmed.unarmedlimitbreak: true
     mcmmo.ability.unarmed.unarmedlimitbreak:
-        description: Adiciona dano a unarmed attacks.
+        description: Adiciona dano a Combate Desarmado attacks.
     mcmmo.ability.unarmed.berserk:
         description: Permite usar a habilidade Frenesi.
     mcmmo.ability.unarmed.blockcracker:
@@ -807,13 +807,13 @@ permissions:
     mcmmo.ability.woodcutting.knockonwood:
         description: Permite usar a habilidade secundária Golpe na Madeira.
     mcmmo.ability.woodcutting.splinter:
-        description: Permite access to Lasca.
+        description: Permite acessar Lasca.
     mcmmo.ability.woodcutting.barksurgeon:
-        description: Permite access to Cirurgião da Casca.
+        description: Permite acessar Cirurgião da Casca.
     mcmmo.ability.woodcutting.naturesbounty:
-        description: Permite access to Dádiva da Natureza.
+        description: Permite acessar Dádiva da Natureza.
     mcmmo.ability.woodcutting.harvestlumber:
-        description: Permite obter itens em dobro ao realizar a atividade: woodcutting.
+        description: Permite obter itens em dobro ao realizar a atividade: Lenhador.
     mcmmo.ability.woodcutting.leafblower:
         description: Permite usar a habilidade Soprador de Folhas.
     mcmmo.ability.woodcutting.treefeller:
@@ -859,26 +859,26 @@ permissions:
             mcmmo.chat.partychat: true
             mcmmo.chat.colors: true
     mcmmo.chat.adminchat:
-        description: Permite participar do chat de admin.
+        description: Permite participar do chat da administração.
     mcmmo.chat.partychat:
-        description: Permite participar do chat de party.
+        description: Permite participar do chat de grupo.
     mcmmo.chat.colors:
         description: Permite que jogadores usem códigos de cor, como &a ou [[GREEN]], nos canais de chat do mcMMO.
     mcmmo.motd:
         description: Permite acessar a mensagem do dia do servidor.
     mcmmo.commands.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.
+        description: Inclui todas as permissões de comandos do mcMMO.
         children:
             mcmmo.commands.all: true
     mcmmo.commands.all:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.
+        description: Inclui todas as permissões de comandos do mcMMO.
         children:
             mcmmo.commands.defaults: true
             mcmmo.commands.defaultsop: true
     mcmmo.commands.defaults:
-        description: Inclui todas as permissões de default mcmmo.commands.
+        description: Inclui todas as permissões padrão de comandos do mcMMO.
         children:
             mcmmo.commands.mmoinfo: true
             mcmmo.commands.acrobatics: true
@@ -915,7 +915,7 @@ permissions:
             mcmmo.commands.mmopower: true
             mcmmo.commands.xprate.show: true
     mcmmo.commands.defaultsop:
-        description: Inclui todas as permissões de default op mcmmo.commands.
+        description: Inclui todas as permissões de comandos do mcMMO destinadas a operadores.
         children:
             mcmmo.commands.addlevels: true
             mcmmo.commands.addlevels.others: true
@@ -1093,43 +1093,43 @@ permissions:
     mcmmo.commands.mctop:
         description: Permite usar o comando /mctop.
     mcmmo.commands.mctop.acrobatics:
-        description: Permite usar o comando /mctop para acrobatics.
+        description: Permite usar o comando /mctop para Acrobacia.
     mcmmo.commands.mctop.alchemy:
-        description: Permite usar o comando /mctop para alchemy.
+        description: Permite usar o comando /mctop para Alquimia.
     mcmmo.commands.mctop.archery:
-        description: Permite usar o comando /mctop para archery.
+        description: Permite usar o comando /mctop para Arquearia.
     mcmmo.commands.mctop.axes:
-        description: Permite usar o comando /mctop para axes.
+        description: Permite usar o comando /mctop para Machados.
     mcmmo.commands.mctop.crossbows:
-        description: Permite usar o comando /mctop para crossbows.
+        description: Permite usar o comando /mctop para Bestas.
     mcmmo.commands.mctop.excavation:
-        description: Permite usar o comando /mctop para excavation.
+        description: Permite usar o comando /mctop para Escavação.
     mcmmo.commands.mctop.fishing:
-        description: Permite usar o comando /mctop para fishing.
+        description: Permite usar o comando /mctop para Pesca.
     mcmmo.commands.mctop.herbalism:
-        description: Permite usar o comando /mctop para herbalism.
+        description: Permite usar o comando /mctop para Herbalismo.
     mcmmo.commands.mctop.maces:
-        description: Permite usar o comando /mctop para maces.
+        description: Permite usar o comando /mctop para Maças.
     mcmmo.commands.mctop.mining:
-        description: Permite usar o comando /mctop para mining.
+        description: Permite usar o comando /mctop para Mineração.
     mcmmo.commands.mctop.repair:
-        description: Permite usar o comando /mctop para repair.
+        description: Permite usar o comando /mctop para Reparação.
     mcmmo.commands.mctop.salvage:
-        description: Permite usar o comando /mctop para salvage.
+        description: Permite usar o comando /mctop para Recuperação.
     mcmmo.commands.mctop.smelting:
-        description: Permite usar o comando /mctop para smelting.
+        description: Permite usar o comando /mctop para Fundição.
     mcmmo.commands.mctop.spears:
-        description: Permite usar o comando /mctop para spears.
+        description: Permite usar o comando /mctop para Lanças.
     mcmmo.commands.mctop.swords:
-        description: Permite usar o comando /mctop para swords.
+        description: Permite usar o comando /mctop para Espadas.
     mcmmo.commands.mctop.taming:
-        description: Permite usar o comando /mctop para taming.
+        description: Permite usar o comando /mctop para Domesticação.
     mcmmo.commands.mctop.tridents:
-        description: Permite usar o comando /mctop para tridents.
+        description: Permite usar o comando /mctop para Tridentes.
     mcmmo.commands.mctop.unarmed:
-        description: Permite usar o comando /mctop para unarmed.
+        description: Permite usar o comando /mctop para Combate Desarmado.
     mcmmo.commands.mctop.woodcutting:
-        description: Permite usar o comando /mctop para woodcutting.
+        description: Permite usar o comando /mctop para Lenhador.
     mcmmo.commands.mining:
         description: Permite usar o comando /mining.
     mcmmo.commands.mmoedit:
@@ -1143,11 +1143,11 @@ permissions:
         description: Permite usar o comando /mhd.
     mcmmo.commands.party.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.party.
+        description: Inclui todas as permissões dos comandos de grupo do mcMMO.
         children:
             mcmmo.commands.party.all: true
     mcmmo.commands.party.all:
-        description: Inclui todas as permissões de mcmmo.commands.party.
+        description: Inclui todas as permissões dos comandos de grupo do mcMMO.
         children:
             mcmmo.commands.party: true
             mcmmo.commands.party.accept: true
@@ -1190,7 +1190,7 @@ permissions:
     mcmmo.commands.party.invite:
         description: Permite usar o comando /party invite.
     mcmmo.commands.party.itemshare:
-        description: Permite usar o comando /party itemshare.
+        description: Permite usar o comando /party itenshare.
     mcmmo.commands.party.join:
         description: Permite usar o comando /party join.
     mcmmo.commands.party.kick:
@@ -1279,29 +1279,29 @@ permissions:
     mcmmo.commands.skillreset:
         description: Permite usar o comando /skillreset.
     mcmmo.commands.skillreset.acrobatics:
-        description: Permite usar o comando /skillreset para acrobatics.
+        description: Permite usar o comando /skillreset para Acrobacia.
     mcmmo.commands.skillreset.alchemy:
-        description: Permite usar o comando /skillreset para alchemy.
+        description: Permite usar o comando /skillreset para Alquimia.
     mcmmo.commands.skillreset.archery:
-        description: Permite usar o comando /skillreset para archery.
+        description: Permite usar o comando /skillreset para Arquearia.
     mcmmo.commands.skillreset.axes:
-        description: Permite usar o comando /skillreset para axes.
+        description: Permite usar o comando /skillreset para Machados.
     mcmmo.commands.skillreset.excavation:
-        description: Permite usar o comando /skillreset para excavation.
+        description: Permite usar o comando /skillreset para Escavação.
     mcmmo.commands.skillreset.fishing:
-        description: Permite usar o comando /skillreset para fishing.
+        description: Permite usar o comando /skillreset para Pesca.
     mcmmo.commands.skillreset.herbalism:
-        description: Permite usar o comando /skillreset para herbalism.
+        description: Permite usar o comando /skillreset para Herbalismo.
     mcmmo.commands.skillreset.mining:
-        description: Permite usar o comando /skillreset para mining.
+        description: Permite usar o comando /skillreset para Mineração.
     mcmmo.commands.skillreset.crossbows:
-        description: Permite usar o comando /skillreset para crossbows.
+        description: Permite usar o comando /skillreset para Bestas.
     mcmmo.commands.skillreset.tridents:
-        description: Permite usar o comando /skillreset para tridents.
+        description: Permite usar o comando /skillreset para Tridentes.
     mcmmo.commands.skillreset.spears:
-        description: Permite usar o comando /skillreset para spears.
+        description: Permite usar o comando /skillreset para Lanças.
     mcmmo.commands.skillreset.maces:
-        description: Permite usar o comando /skillreset para maces.
+        description: Permite usar o comando /skillreset para Maças.
     mcmmo.commands.skillreset.others.*:
         default: false
         description: Inclui todas as permissões de mcmmo.commands.skillreset.others.
@@ -1333,57 +1333,57 @@ permissions:
     mcmmo.commands.skillreset.others:
         description: Permite usar o comando /skillreset para outros jogadores.
     mcmmo.commands.skillreset.others.acrobatics:
-        description: Permite usar o comando /skillreset para acrobatics for outros jogadores.
+        description: Permite usar o comando /skillreset para Acrobacia for outros jogadores.
     mcmmo.commands.skillreset.others.alchemy:
-        description: Permite usar o comando /skillreset para alchemy for outros jogadores.
+        description: Permite usar o comando /skillreset para Alquimia for outros jogadores.
     mcmmo.commands.skillreset.others.archery:
-        description: Permite usar o comando /skillreset para archery for outros jogadores.
+        description: Permite usar o comando /skillreset para Arquearia for outros jogadores.
     mcmmo.commands.skillreset.others.axes:
-        description: Permite usar o comando /skillreset para axes for outros jogadores.
+        description: Permite usar o comando /skillreset para Machados for outros jogadores.
     mcmmo.commands.skillreset.others.excavation:
-        description: Permite usar o comando /skillreset para excavation for outros jogadores.
+        description: Permite usar o comando /skillreset para Escavação for outros jogadores.
     mcmmo.commands.skillreset.others.fishing:
-        description: Permite usar o comando /skillreset para fishing for outros jogadores.
+        description: Permite usar o comando /skillreset para Pesca for outros jogadores.
     mcmmo.commands.skillreset.others.herbalism:
-        description: Permite usar o comando /skillreset para herbalism for outros jogadores.
+        description: Permite usar o comando /skillreset para Herbalismo for outros jogadores.
     mcmmo.commands.skillreset.others.mining:
-        description: Permite usar o comando /skillreset para mining for outros jogadores.
+        description: Permite usar o comando /skillreset para Mineração for outros jogadores.
     mcmmo.commands.skillreset.others.repair:
-        description: Permite usar o comando /skillreset para repair for outros jogadores.
+        description: Permite usar o comando /skillreset para Reparação for outros jogadores.
     mcmmo.commands.skillreset.others.salvage:
-        description: Permite usar o comando /skillreset para salvage for outros jogadores.
+        description: Permite usar o comando /skillreset para Recuperação for outros jogadores.
     mcmmo.commands.skillreset.others.smelting:
-        description: Permite usar o comando /skillreset para smelting for outros jogadores.
+        description: Permite usar o comando /skillreset para Fundição for outros jogadores.
     mcmmo.commands.skillreset.others.spears:
-        description: Permite usar o comando /skillreset para spears for outros jogadores.
+        description: Permite usar o comando /skillreset para Lanças for outros jogadores.
     mcmmo.commands.skillreset.others.swords:
-        description: Permite usar o comando /skillreset para swords for outros jogadores.
+        description: Permite usar o comando /skillreset para Espadas for outros jogadores.
     mcmmo.commands.skillreset.others.taming:
-        description: Permite usar o comando /skillreset para taming for outros jogadores.
+        description: Permite usar o comando /skillreset para Domesticação for outros jogadores.
     mcmmo.commands.skillreset.others.unarmed:
-        description: Permite usar o comando /skillreset para unarmed for outros jogadores.
+        description: Permite usar o comando /skillreset para Combate Desarmado for outros jogadores.
     mcmmo.commands.skillreset.others.woodcutting:
-        description: Permite usar o comando /skillreset para woodcutting for outros jogadores.
+        description: Permite usar o comando /skillreset para Lenhador for outros jogadores.
     mcmmo.commands.skillreset.others.crossbows:
-        description: Permite usar o comando /skillreset para crossbows for outros jogadores.
+        description: Permite usar o comando /skillreset para Bestas for outros jogadores.
     mcmmo.commands.skillreset.others.tridents:
-        description: Permite usar o comando /skillreset para tridents for outros jogadores.
+        description: Permite usar o comando /skillreset para Tridentes for outros jogadores.
     mcmmo.commands.skillreset.others.maces:
-        description: Permite usar o comando /skillreset para maces for outros jogadores.
+        description: Permite usar o comando /skillreset para Maças for outros jogadores.
     mcmmo.commands.skillreset.repair:
-        description: Permite usar o comando /skillreset para repair.
+        description: Permite usar o comando /skillreset para Reparação.
     mcmmo.commands.skillreset.salvage:
-        description: Permite usar o comando /skillreset para smelting.
+        description: Permite usar o comando /skillreset para Fundição.
     mcmmo.commands.skillreset.smelting:
-        description: Permite usar o comando /skillreset para smelting.
+        description: Permite usar o comando /skillreset para Fundição.
     mcmmo.commands.skillreset.swords:
-        description: Permite usar o comando /skillreset para swords.
+        description: Permite usar o comando /skillreset para Espadas.
     mcmmo.commands.skillreset.taming:
-        description: Permite usar o comando /skillreset para taming.
+        description: Permite usar o comando /skillreset para Domesticação.
     mcmmo.commands.skillreset.unarmed:
-        description: Permite usar o comando /skillreset para unarmed.
+        description: Permite usar o comando /skillreset para Combate Desarmado.
     mcmmo.commands.skillreset.woodcutting:
-        description: Permite usar o comando /skillreset para woodcutting.
+        description: Permite usar o comando /skillreset para Lenhador.
     mcmmo.commands.salvage:
         description: Permite usar o comando /salvage.
     mcmmo.commands.smelting:
@@ -1413,9 +1413,9 @@ permissions:
     mcmmo.commands.xprate.reset:
         description: Permite usar o comando /xprate reset.
     mcmmo.commands.xprate.set:
-        description: Permite access to the xprate command to control eventos de XP.
+        description: Permite acessar xprate command to control eventos de XP.
     mcmmo.commands.xprate.show:
-        description: Permite access to the xprate command to view the current xp rate.
+        description: Permite acessar xprate command to view the current multiplicador de XP.
     mcmmo.item.*:
         default: true
         description: Inclui todas as permissões de itens do mcMMO.
