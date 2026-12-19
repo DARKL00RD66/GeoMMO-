@@ -1,6 +1,4 @@
-# Compiles and packages GeoMMO for Paper 1.21.11 / Java 21.
-# The legacy unit-test harness currently expects a running Paper RegistryAccess service.
-# Keep packaging separate so a compile-verified JAR can be inspected and runtime-tested.
+# Compiles, validates, and packages GeoMMO for Paper 1.21.11 / Java 21.
 name: Build and package GeoMMO
 
 on:
@@ -36,6 +34,12 @@ jobs:
           java-version: '21'
           cache: maven
 
+      - name: Validate plugin descriptor YAML
+        shell: bash
+        run: |
+          set -euo pipefail
+          ruby -e 'require "yaml"; d = YAML.load_file("src/main/resources/plugin.yml"); abort "Wrong plugin name" unless d["name"] == "mcMMO"; abort "Wrong main class" unless d["main"] == "com.gmail.nossr50.mcMMO"; puts "plugin.yml YAML syntax and entrypoint validated"'
+
       - name: Compile and package (unit tests skipped)
         run: mvn --batch-mode --no-transfer-progress clean package -DskipTests -DdisableXmlReport=true
 
@@ -47,13 +51,13 @@ jobs:
           jar tf target/mcMMO.jar | grep -Fx 'plugin.yml'
           jar tf target/mcMMO.jar | grep -Fx 'com/gmail/nossr50/mcMMO.class'
           jar tf target/mcMMO.jar | grep -Fx 'com/gmail/nossr50/locale/locale_pt_BR.properties'
-          unzip -p target/mcMMO.jar plugin.yml | grep -F 'version: 2.3.005'
+          unzip -p target/mcMMO.jar plugin.yml | ruby -e 'require "yaml"; d = YAML.safe_load(STDIN.read); abort "Wrong packaged version" unless d["version"] == "2.3.006"; abort "Wrong plugin entrypoint" unless d["main"] == "com.gmail.nossr50.mcMMO"; puts "Packaged plugin.yml validated"'
           echo "JAR validated: $(stat -c%s target/mcMMO.jar) bytes"
 
       - name: Upload GeoMMO plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: GeoMMO-2.3.005-Paper-1.21.11-Java-21
+          name: GeoMMO-2.3.006-Paper-1.21.11-Java-21
           path: target/mcMMO.jar
           if-no-files-found: error
           retention-days: 30
