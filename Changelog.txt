@@ -1,3 +1,7 @@
+Version 2.3.006
+    Fixed YAML parsing of translated plugin.yml descriptions by quoting command and permission description values
+    Added an actual YAML parser check to the build before packaging the plugin JAR
+
 Version 2.3.005
     Updated Adventure API to 4.25.0 to match Paper 1.21.11 and restore missing player-head object API classes
 
