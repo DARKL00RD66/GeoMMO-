@@ -20,171 +20,171 @@ api-version: '1.21'
 commands:
     mmoxpbar:
         aliases: xpbarsettings
-        description: Altera as configurações da barra de XP
+        description: "Altera as configurações da barra de XP"
     mmodebug:
         aliases: [ mcmmodebugmode ]
-        description: Ativa ou desativa o modo de depuração, que exibe informações úteis no chat
+        description: "Ativa ou desativa o modo de depuração, que exibe informações úteis no chat"
     mmoinfo:
         aliases: [ mcinfo ]
-        description: Exibe páginas de informações do mcMMO
+        description: "Exibe páginas de informações do mcMMO"
         permission: mcmmo.commands.mmoinfo
     xprate:
         aliases: [ mcxprate ]
-        description: Consulta ou altera o multiplicador de XP e inicia eventos
+        description: "Consulta ou altera o multiplicador de XP e inicia eventos"
         permission: mcmmo.commands.xprate
     mcmmo:
-        description: Exibe uma breve descrição do plugin
+        description: "Exibe uma breve descrição do plugin"
         permission: mcmmo.commands.mcmmo
     mctop:
-        description: Exibe as classificações do mcMMO
+        description: "Exibe as classificações do mcMMO"
         permission: mcmmo.commands.mctop
     mcrank:
-        description: Exibe a posição de um jogador no ranking do mcMMO
+        description: "Exibe a posição de um jogador no ranking do mcMMO"
         permission: mcmmo.commands.mcrank
     addxp:
-        description: Adiciona XP do mcMMO a um jogador
+        description: "Adiciona XP do mcMMO a um jogador"
         permission: mcmmo.commands.addxp
     addlevels:
-        description: Adiciona níveis do mcMMO a um jogador
+        description: "Adiciona níveis do mcMMO a um jogador"
         permission: mcmmo.commands.addlevels
     mcability:
-        description: Alterna a preparação de habilidades ao clicar com o botão direito
+        description: "Alterna a preparação de habilidades ao clicar com o botão direito"
         permission: mcmmo.commands.mcability
     mcrefresh:
-        description: Redefine os tempos de recarga do mcMMO
+        description: "Redefine os tempos de recarga do mcMMO"
         permission: mcmmo.commands.mcrefresh
     mccooldown:
-        description: Exibe os tempos de recarga de todas as suas habilidades do mcMMO
+        description: "Exibe os tempos de recarga de todas as suas habilidades do mcMMO"
         aliases: [ mccooldowns ]
         permission: mcmmo.commands.mccooldown
     mcchatspy:
-        description: Ativa ou desativa a espionagem do chat de grupos do mcMMO
+        description: "Ativa ou desativa a espionagem do chat de grupos do mcMMO"
         permission: mcmmo.commands.mcchatspy
     mcgod:
-        description: Ativa ou desativa o modo invulnerável do mcMMO
+        description: "Ativa ou desativa o modo invulnerável do mcMMO"
         permission: mcmmo.commands.mcgod
     mcstats:
         aliases: [ stats ]
-        description: Exibe seus atributos e XP do mcMMO
+        description: "Exibe seus atributos e XP do mcMMO"
         permission: mcmmo.commands.mcstats
     mcremove:
-        description: Remove um jogador do banco de dados
+        description: "Remove um jogador do banco de dados"
         permission: mcmmo.commands.mcremove
     mmoedit:
-        description: Edita os valores das habilidades de um jogador
+        description: "Edita os valores das habilidades de um jogador"
         permission: mcmmo.commands.mmoedit
     ptp:
-        description: Teletransporta você até um membro do seu grupo
+        description: "Teletransporta você até um membro do seu grupo"
         permission: mcmmo.commands.ptp
     party:
-        description: Cria um grupo ou entra em um grupo existente
+        description: "Cria um grupo ou entra em um grupo existente"
         permission: mcmmo.commands.party
     inspect:
         aliases: [ mcinspect, mmoinspect ]
-        description: Exibe informações detalhadas do mcMMO sobre outro jogador
+        description: "Exibe informações detalhadas do mcMMO sobre outro jogador"
         permission: mcmmo.commands.inspect
     mmoshowdb:
-        description: Exibe o tipo de banco de dados atual (para uso posterior com /mmoupdate)
+        description: "Exibe o tipo de banco de dados atual (para uso posterior com /mmoupdate)"
         permission: mcmmo.commands.mmoshowdb
     mcconvert:
-        description: Converte entre diferentes tipos de banco de dados e fórmulas
+        description: "Converte entre diferentes tipos de banco de dados e fórmulas"
         permission: mcmmo.commands.mcconvert
     partychat:
         aliases: [ pc, p ]
-        description: Alterna o chat do grupo ou envia mensagens para ele
+        description: "Alterna o chat do grupo ou envia mensagens para ele"
         permission: mcmmo.chat.partychat
     skillreset:
-        description: Redefine o nível de uma ou de todas as suas habilidades
+        description: "Redefine o nível de uma ou de todas as suas habilidades"
         permission: mcmmo.commands.skillreset
     excavation:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.excavation
     herbalism:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.herbalism
     mining:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.mining
     woodcutting:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.woodcutting
     axes:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.axes
     archery:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.archery
     crossbows:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.crossbows
     swords:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.swords
     taming:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.taming
     tridents:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.tridents
     unarmed:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.unarmed
     acrobatics:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.acrobatics
     repair:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.repair
     fishing:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.fishing
     smelting:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.smelting
     spears:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.spears
     alchemy:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.alchemy
     salvage:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.salvage
     maces:
-        description: Exibe informações detalhadas sobre a habilidade do mcMMO
+        description: "Exibe informações detalhadas sobre a habilidade do mcMMO"
         permission: mcmmo.commands.maces
     mmopower:
-        description: Exibe informações sobre maestria das habilidades e nível de poder
+        description: "Exibe informações sobre maestria das habilidades e nível de poder"
         permission: mcmmo.commands.mmopower
         aliases: [ mmopowerlevel, powerlevel ]
     adminchat:
         aliases: [ ac, a ]
-        description: Alterna o chat da administração ou envia mensagens para ele
+        description: "Alterna o chat da administração ou envia mensagens para ele"
         permission: mcmmo.chat.adminchat
     mcpurge:
-        description: Remove do banco de dados jogadores com nível de poder 0 e/ou que não se conectam há vários meses.
+        description: "Remove do banco de dados jogadores com nível de poder 0 e/ou que não se conectam há vários meses."
         permission: mcmmo.commands.mcpurge
     mcnotify:
         aliases: [ notify ]
-        description: Ativa ou desativa as notificações de habilidades do mcMMO no chat
+        description: "Ativa ou desativa as notificações de habilidades do mcMMO no chat"
         permission: mcmmo.commands.mcnotify
     mclevelupsound:
         aliases: [ levelupsound ]
-        description: Ativa ou desativa o som de subida de nível do mcMMO
+        description: "Ativa ou desativa o som de subida de nível do mcMMO"
         permission: mcmmo.commands.mclevelupsound
     mcscoreboard:
         aliases: [ mcsb ]
-        description: Gerencia o placar do mcMMO
+        description: "Gerencia o placar do mcMMO"
         permission: mcmmo.commands.mcscoreboard
     mcmmoreloadlocale:
         aliases: [ mcreloadlocale ]
-        description: Recarrega o idioma do mcMMO
+        description: "Recarrega o idioma do mcMMO"
         permission: mcmmo.commands.reloadlocale
 permissions:
     #mcmmo.defaults is the intended default permission, give this to your players for the intended experience
     mcmmo.defaults:
         default: true
-        description: Permissões do mcMMO concedidas por padrão aos jogadores.
+        description: "Permissões do mcMMO concedidas por padrão aos jogadores."
         children:
             mcmmo.chat.partychat: true
             mcmmo.commands.defaults: true
@@ -194,7 +194,7 @@ permissions:
             mcmmo.broadcast.levelup: true
     mcmmo.defaultsop:
         default: op
-        description: Permissões do mcMMO concedidas por padrão aos operadores.
+        description: "Permissões do mcMMO concedidas por padrão aos operadores."
         children:
             mcmmo.chat.adminchat: true
             mcmmo.commands.defaultsop: true
@@ -202,12 +202,12 @@ permissions:
             mcmmo.tools.all: true
     mcmmo.*:
         default: false
-        description: Inclui todas as permissões do mcMMO.
+        description: "Inclui todas as permissões do mcMMO."
         children:
             mcmmo.all: true
     mcmmo.all:
         default: false
-        description: Inclui todas as permissões do mcMMO.
+        description: "Inclui todas as permissões do mcMMO."
         children:
             mcmmo.admin: true
             mcmmo.bypass.all: true
@@ -217,15 +217,15 @@ permissions:
             mcmmo.party.all: true
             mcmmo.perks.all: true
     mcmmo.broadcast.levelup:
-        description: Anuncia no chat as conquistas do jogador ao atingir determinados marcos de nível.
+        description: "Anuncia no chat as conquistas do jogador ao atingir determinados marcos de nível."
     mcmmo.ability.*:
         default: false
-        description: Inclui todas as permissões de habilidades do mcMMO.
+        description: "Inclui todas as permissões de habilidades do mcMMO."
         children:
             mcmmo.ability.all: true
     mcmmo.ability.all:
         default: false
-        description: Inclui todas as permissões de habilidades do mcMMO.
+        description: "Inclui todas as permissões de habilidades do mcMMO."
         children:
             mcmmo.ability.acrobatics.all: true
             mcmmo.ability.alchemy.all: true
@@ -248,39 +248,39 @@ permissions:
             mcmmo.ability.woodcutting.all: true
     mcmmo.ability.acrobatics.*:
         default: false
-        description: Permite usar todas as habilidades de Acrobacia.
+        description: "Permite usar todas as habilidades de Acrobacia."
         children:
             mcmmo.ability.acrobatics.all: true
     mcmmo.ability.acrobatics.all:
-        description: Permite usar todas as habilidades de Acrobacia.
+        description: "Permite usar todas as habilidades de Acrobacia."
         children:
             mcmmo.ability.acrobatics.dodge: true
             mcmmo.ability.acrobatics.roll: true
     mcmmo.ability.acrobatics.dodge:
-        description: Permite usar a habilidade Esquiva.
+        description: "Permite usar a habilidade Esquiva."
     mcmmo.ability.acrobatics.roll:
-        description: Permite usar a habilidade Rolamento.
+        description: "Permite usar a habilidade Rolamento."
     mcmmo.ability.alchemy.*:
         default: false
-        description: Permite usar todas as habilidades de Alquimia.
+        description: "Permite usar todas as habilidades de Alquimia."
         children:
             mcmmo.ability.alchemy.all: true
     mcmmo.ability.alchemy.all:
-        description: Permite usar todas as habilidades de Alquimia.
+        description: "Permite usar todas as habilidades de Alquimia."
         children:
             mcmmo.ability.alchemy.catalysis: true
             mcmmo.ability.alchemy.concoctions: true
     mcmmo.ability.alchemy.catalysis:
-        description: Permite usar a habilidade Catálise.
+        description: "Permite usar a habilidade Catálise."
     mcmmo.ability.alchemy.concoctions:
-        description: Permite usar a habilidade Misturas.
+        description: "Permite usar a habilidade Misturas."
     mcmmo.ability.archery.*:
         default: false
-        description: Permite usar todas as habilidades de Arquearia.
+        description: "Permite usar todas as habilidades de Arquearia."
         children:
             mcmmo.ability.archery.all: true
     mcmmo.ability.archery.all:
-        description: Permite usar todas as habilidades de Arquearia.
+        description: "Permite usar todas as habilidades de Arquearia."
         children:
             mcmmo.ability.archery.explosiveshot: true
             mcmmo.ability.archery.skillshot: true
@@ -288,22 +288,22 @@ permissions:
             mcmmo.ability.archery.arrowretrieval: true
             mcmmo.ability.archery.archerylimitbreak: true
     mcmmo.ability.archery.explosiveshot:
-        description: Permite usar a habilidade Disparo Explosivo super para Arquearia.
+        description: "Permite usar a habilidade Disparo Explosivo super para Arquearia."
     mcmmo.ability.archery.archerylimitbreak:
-        description: Adiciona dano a arcos.
+        description: "Adiciona dano a arcos."
     mcmmo.ability.archery.skillshot:
-        description: Permite causar dano adicional com a habilidade Arquearia Tiro Certeiro.
+        description: "Permite causar dano adicional com a habilidade Arquearia Tiro Certeiro."
     mcmmo.ability.archery.daze:
-        description: Permite usar a habilidade Atordoamento.
+        description: "Permite usar a habilidade Atordoamento."
     mcmmo.ability.archery.arrowretrieval:
-        description: Permite rastrear e recuperar flechas.
+        description: "Permite rastrear e recuperar flechas."
     mcmmo.ability.axes.*:
         default: false
-        description: Permite usar todas as habilidades de Machados.
+        description: "Permite usar todas as habilidades de Machados."
         children:
             mcmmo.ability.axes.all: true
     mcmmo.ability.axes.all:
-        description: Permite usar todas as habilidades de Machados.
+        description: "Permite usar todas as habilidades de Machados."
         children:
             mcmmo.ability.axes.axemastery: true
             mcmmo.ability.axes.criticalstrikes: true
@@ -312,54 +312,54 @@ permissions:
             mcmmo.ability.axes.skullsplitter: true
             mcmmo.ability.axes.axeslimitbreak: true
     mcmmo.ability.axes.axeslimitbreak:
-        description: Adiciona dano a Machados.
+        description: "Adiciona dano a Machados."
     mcmmo.ability.axes.axemastery:
-        description: Permite causar dano adicional com Machados.
+        description: "Permite causar dano adicional com Machados."
     mcmmo.ability.axes.criticalstrikes:
-        description: Permite usar a habilidade Golpes Críticos.
+        description: "Permite usar a habilidade Golpes Críticos."
     mcmmo.ability.axes.greaterimpact:
-        description: Permite usar a habilidade Impactoo Maior.
+        description: "Permite usar a habilidade Impactoo Maior."
     mcmmo.ability.axes.armorimpact:
-        description: Permite usar a habilidade Impacto.
+        description: "Permite usar a habilidade Impacto."
     mcmmo.ability.axes.skullsplitter:
-        description: Permite usar a habilidade Corte de Crânios.
+        description: "Permite usar a habilidade Corte de Crânios."
     mcmmo.ability.crossbows.*:
-        description: Permite usar todas as habilidades de Bestas.
+        description: "Permite usar todas as habilidades de Bestas."
         children:
             mcmmo.ability.crossbows.all: true
     mcmmo.ability.crossbows.all:
-        description: Permite usar todas as habilidades de Bestas.
+        description: "Permite usar todas as habilidades de Bestas."
         children:
             mcmmo.ability.crossbows.trickshot: true
             mcmmo.ability.crossbows.poweredshot: true
             mcmmo.ability.crossbows.crossbowslimitbreak: true
     mcmmo.ability.crossbows.crossbowslimitbreak:
-        description: Adiciona dano a Bestas.
+        description: "Adiciona dano a Bestas."
     mcmmo.ability.crossbows.trickshot:
-        description: Permite usar a habilidade Tiro Mirabolante.
+        description: "Permite usar a habilidade Tiro Mirabolante."
     mcmmo.ability.crossbows.poweredshot:
-        description: Permite usar a habilidade Disparo Potente.
+        description: "Permite usar a habilidade Disparo Potente."
     mcmmo.ability.excavation.*:
         default: false
-        description: Permite usar todas as habilidades de Escavação.
+        description: "Permite usar todas as habilidades de Escavação."
         children:
             mcmmo.ability.excavation.all: true
     mcmmo.ability.excavation.all:
-        description: Permite usar todas as habilidades de Escavação.
+        description: "Permite usar todas as habilidades de Escavação."
         children:
             mcmmo.ability.excavation.gigadrillbreaker: true
             mcmmo.ability.excavation.archaeology: true
     mcmmo.ability.excavation.gigadrillbreaker:
-        description: Permite usar a habilidade Super Broca.
+        description: "Permite usar a habilidade Super Broca."
     mcmmo.ability.excavation.archaeology:
-        description: Permite obter tesouros com Escavação.
+        description: "Permite obter tesouros com Escavação."
     mcmmo.ability.fishing.*:
         default: false
-        description: Permite usar todas as habilidades de Pesca.
+        description: "Permite usar todas as habilidades de Pesca."
         children:
             mcmmo.ability.fishing.all: true
     mcmmo.ability.fishing.all:
-        description: Permite usar todas as habilidades de Pesca.
+        description: "Permite usar todas as habilidades de Pesca."
         children:
             mcmmo.ability.fishing.fishermansdiet: true
             mcmmo.ability.fishing.icefishing: true
@@ -369,26 +369,26 @@ permissions:
             mcmmo.ability.fishing.treasurehunter: true
             mcmmo.ability.fishing.vanillaxpboost: true
     mcmmo.ability.fishing.fishermansdiet:
-        description: Permite usar a habilidade Dieta do Pescador.
+        description: "Permite usar a habilidade Dieta do Pescador."
     mcmmo.ability.fishing.icefishing:
-        description: Permite usar a habilidade Pesca no Gelo.
+        description: "Permite usar a habilidade Pesca no Gelo."
     mcmmo.ability.fishing.magichunter:
-        description: Permite obter itens encantados com Pesca.
+        description: "Permite obter itens encantados com Pesca."
     mcmmo.ability.fishing.masterangler:
-        description: Permite usar a habilidade Mestre Pescador.
+        description: "Permite usar a habilidade Mestre Pescador."
     mcmmo.ability.fishing.shake:
-        description: Permite usar a habilidade Sacudir Criaturas.
+        description: "Permite usar a habilidade Sacudir Criaturas."
     mcmmo.ability.fishing.treasurehunter:
-        description: Permite obter tesouros com Pesca.
+        description: "Permite obter tesouros com Pesca."
     mcmmo.ability.fishing.vanillaxpboost:
-        description: Permite receber o bônus de XP padrão de Pesca.
+        description: "Permite receber o bônus de XP padrão de Pesca."
     mcmmo.ability.herbalism.*:
         default: false
-        description: Permite usar todas as habilidades de Herbalismo.
+        description: "Permite usar todas as habilidades de Herbalismo."
         children:
             mcmmo.ability.herbalism.all: true
     mcmmo.ability.herbalism.all:
-        description: Permite usar todas as habilidades de Herbalismo.
+        description: "Permite usar todas as habilidades de Herbalismo."
         children:
             mcmmo.ability.herbalism.doubledrops: true
             mcmmo.ability.herbalism.farmersdiet: true
@@ -398,30 +398,30 @@ permissions:
             mcmmo.ability.herbalism.shroomthumb: true
             mcmmo.ability.herbalism.verdantbounty: true
     mcmmo.ability.herbalism.verdantbounty:
-        description: Permite acessar a progressão avançada de Herbalismo.
+        description: "Permite acessar a progressão avançada de Herbalismo."
     mcmmo.ability.herbalism.doubledrops:
-        description: Permite obter itens em dobro com Herbalismo.
+        description: "Permite obter itens em dobro com Herbalismo."
     mcmmo.ability.herbalism.farmersdiet:
-        description: Permite usar a habilidade Dieta do Agricultor.
+        description: "Permite usar a habilidade Dieta do Agricultor."
     mcmmo.ability.herbalism.greenterra:
-        description: Permite usar a habilidade Terra Verde.
+        description: "Permite usar a habilidade Terra Verde."
     mcmmo.ability.herbalism.greenthumb.*:
         default: false
-        description: Permite usar todas as habilidades de Polegar Verde.
+        description: "Permite usar todas as habilidades de Polegar Verde."
         children:
             mcmmo.ability.herbalism.greenthumb.all: true
     mcmmo.ability.herbalism.greenthumb.all:
-        description: Permite usar todas as habilidades de Polegar Verde em blocos.
+        description: "Permite usar todas as habilidades de Polegar Verde em blocos."
         children:
             mcmmo.ability.herbalism.greenthumb.blocks.all: true
             mcmmo.ability.herbalism.greenthumb.plants.all: true
     mcmmo.ability.herbalism.greenthumb.blocks.*:
         default: false
-        description: Permite usar todas as habilidades de Polegar Verde em blocos.
+        description: "Permite usar todas as habilidades de Polegar Verde em blocos."
         children:
             mcmmo.ability.herbalism.greenthumb.blocks.all: true
     mcmmo.ability.herbalism.greenthumb.blocks.all:
-        description: Permite usar todas as habilidades de Polegar Verde em blocos.
+        description: "Permite usar todas as habilidades de Polegar Verde em blocos."
         children:
             mcmmo.ability.herbalism.greenthumb.blocks.cobblestone: true
             mcmmo.ability.herbalism.greenthumb.blocks.cobblestone_wall: true
@@ -429,22 +429,22 @@ permissions:
             mcmmo.ability.herbalism.greenthumb.blocks.grasspath: true
             mcmmo.ability.herbalism.greenthumb.blocks.stonebricks: true
     mcmmo.ability.herbalism.greenthumb.blocks.cobblestone:
-        description: Permite usar a habilidade Polegar Verde para pedregulho.
+        description: "Permite usar a habilidade Polegar Verde para pedregulho."
     mcmmo.ability.herbalism.greenthumb.blocks.cobblestone_wall:
-        description: Permite usar a habilidade Polegar Verde para muros de pedregulho.
+        description: "Permite usar a habilidade Polegar Verde para muros de pedregulho."
     mcmmo.ability.herbalism.greenthumb.blocks.dirt:
-        description: Permite usar a habilidade Polegar Verde para dirt.
+        description: "Permite usar a habilidade Polegar Verde para dirt."
     mcmmo.ability.herbalism.greenthumb.blocks.grasspath:
-        description: Permite usar a habilidade Polegar Verde para trilha de terra.
+        description: "Permite usar a habilidade Polegar Verde para trilha de terra."
     mcmmo.ability.herbalism.greenthumb.blocks.stonebricks:
-        description: Permite usar a habilidade Polegar Verde para tijolos de pedra lisos.
+        description: "Permite usar a habilidade Polegar Verde para tijolos de pedra lisos."
     mcmmo.ability.herbalism.greenthumb.plants.*:
         default: false
-        description: Permite usar todas as habilidades de Polegar Verde em plantas.
+        description: "Permite usar todas as habilidades de Polegar Verde em plantas."
         children:
             mcmmo.ability.herbalism.greenthumb.plants.all: true
     mcmmo.ability.herbalism.greenthumb.plants.all:
-        description: Permite usar todas as habilidades de Polegar Verde em plantas.
+        description: "Permite usar todas as habilidades de Polegar Verde em plantas."
         children:
             mcmmo.ability.herbalism.greenthumb.plants.carrots: true
             mcmmo.ability.herbalism.greenthumb.plants.cocoa: true
@@ -453,45 +453,45 @@ permissions:
             mcmmo.ability.herbalism.greenthumb.plants.potatoes: true
             mcmmo.ability.herbalism.greenthumb.plants.beetroots: true
     mcmmo.ability.herbalism.greenthumb.plants.carrots:
-        description: Permite usar a habilidade Polegar Verde para cenouras.
+        description: "Permite usar a habilidade Polegar Verde para cenouras."
     mcmmo.ability.herbalism.greenthumb.plants.cocoa:
-        description: Permite usar a habilidade Polegar Verde para cacau.
+        description: "Permite usar a habilidade Polegar Verde para cacau."
     mcmmo.ability.herbalism.greenthumb.plants.wheat:
-        description: Permite usar a habilidade Polegar Verde para trigo.
+        description: "Permite usar a habilidade Polegar Verde para trigo."
     mcmmo.ability.herbalism.greenthumb.plants.netherwart:
-        description: Permite usar a habilidade Polegar Verde para fungo do Nether.
+        description: "Permite usar a habilidade Polegar Verde para fungo do Nether."
     mcmmo.ability.herbalism.greenthumb.plants.potatoes:
-        description: Permite usar a habilidade Polegar Verde para batatas.
+        description: "Permite usar a habilidade Polegar Verde para batatas."
     mcmmo.ability.herbalism.greenthumb.plants.beetroots:
-        description: Permite usar a habilidade Polegar Verde para beterrabas.
+        description: "Permite usar a habilidade Polegar Verde para beterrabas."
     mcmmo.ability.herbalism.hylianluck:
-        description: Permite usar a habilidade Sorte Hylian.
+        description: "Permite usar a habilidade Sorte Hylian."
     mcmmo.ability.herbalism.shroomthumb:
-        description: Permite usar a habilidade Polegar dos Cogumelos.
+        description: "Permite usar a habilidade Polegar dos Cogumelos."
     mcmmo.ability.maces.*:
         default: false
-        description: Permite usar todas as habilidades de Maças.
+        description: "Permite usar todas as habilidades de Maças."
         children:
             mcmmo.ability.mining.all: true
     mcmmo.ability.maces.all:
-        description: Permite usar todas as habilidades de Maças.
+        description: "Permite usar todas as habilidades de Maças."
         children:
             mcmmo.ability.maces.crush: true
             mcmmo.ability.maces.cripple: true
             mcmmo.ability.maces.maceslimitbreak: true
     mcmmo.ability.maces.maceslimitbreak:
-        description: Permite usar a habilidade secundária Quebra de Limite das Maças.
+        description: "Permite usar a habilidade secundária Quebra de Limite das Maças."
     mcmmo.ability.maces.crush:
-        description: Permite usar a habilidade Esmagamento.
+        description: "Permite usar a habilidade Esmagamento."
     mcmmo.ability.maces.cripple:
-        description: Permite usar a habilidade Enfraquecimento.
+        description: "Permite usar a habilidade Enfraquecimento."
     mcmmo.ability.mining.*:
         default: false
-        description: Permite usar todas as habilidades de Mineração.
+        description: "Permite usar todas as habilidades de Mineração."
         children:
             mcmmo.ability.mining.all: true
     mcmmo.ability.mining.all:
-        description: Permite usar todas as habilidades de Mineração.
+        description: "Permite usar todas as habilidades de Mineração."
         children:
             mcmmo.ability.mining.blastmining.all: true
             mcmmo.ability.mining.doubledrops: true
@@ -499,34 +499,34 @@ permissions:
             mcmmo.ability.mining.motherlode: true
     mcmmo.ability.mining.blastmining.*:
         default: false
-        description: Permite usar todas as habilidades de Blast Mineração.
+        description: "Permite usar todas as habilidades de Blast Mineração."
         children:
             mcmmo.ability.mining.blastmining.all: true
     mcmmo.ability.mining.blastmining.all:
-        description: Permite usar todas as habilidades de Blast Mineração.
+        description: "Permite usar todas as habilidades de Blast Mineração."
         children:
             mcmmo.ability.mining.blastmining.biggerbombs: true
             mcmmo.ability.mining.blastmining.demolitionsexpertise: true
             mcmmo.ability.mining.blastmining.detonate: true
     mcmmo.ability.mining.blastmining.biggerbombs:
-        description: Permite usar a habilidade Bombas Maiores.
+        description: "Permite usar a habilidade Bombas Maiores."
     mcmmo.ability.mining.blastmining.demolitionsexpertise:
-        description: Permite usar a habilidade Especialista em Demolição.
+        description: "Permite usar a habilidade Especialista em Demolição."
     mcmmo.ability.mining.blastmining.detonate:
-        description: Permite for detonação remota de TNT.
+        description: "Permite for detonação remota de TNT."
     mcmmo.ability.mining.motherlode:
-        description: Permite usar a habilidade secundária moutros lode.
+        description: "Permite usar a habilidade secundária moutros lode."
     mcmmo.ability.mining.doubledrops:
-        description: Permite obter itens em dobro ao realizar a atividade: Mineração.
+        description: "Permite obter itens em dobro ao realizar a atividade: Mineração."
     mcmmo.ability.mining.superbreaker:
-        description: Permite usar a habilidade Super Quebra.
+        description: "Permite usar a habilidade Super Quebra."
     mcmmo.ability.repair.*:
         default: false
-        description: Permite usar todas as habilidades de Reparação.
+        description: "Permite usar todas as habilidades de Reparação."
         children:
             mcmmo.ability.repair.all: true
     mcmmo.ability.repair.all:
-        description: Permite usar todas as habilidades de Reparação.
+        description: "Permite usar todas as habilidades de Reparação."
         children:
             mcmmo.ability.repair.arcaneforging: true
             mcmmo.ability.repair.superrepair: true
@@ -546,44 +546,44 @@ permissions:
             mcmmo.ability.repair.toolrepair: true
             mcmmo.ability.repair.woodrepair: true
     mcmmo.ability.repair.arcaneforging:
-        description: Permite usar a habilidade Forja Arcana.
+        description: "Permite usar a habilidade Forja Arcana."
     mcmmo.ability.repair.armorrepair:
-        description: Permite reparar armaduras.
+        description: "Permite reparar armaduras."
     mcmmo.ability.repair.netheriterepair:
-        description: Permite reparar armaduras de Netherita ferramentas e.
+        description: "Permite reparar armaduras de Netherita ferramentas e."
     mcmmo.ability.repair.diamondrepair:
-        description: Permite reparar armaduras de diamante ferramentas e.
+        description: "Permite reparar armaduras de diamante ferramentas e."
     mcmmo.ability.repair.copperrepair:
-        description: Permite reparar armaduras de cobre ferramentas e.
+        description: "Permite reparar armaduras de cobre ferramentas e."
     mcmmo.ability.repair.goldrepair:
-        description: Permite reparar armaduras de ouro ferramentas e.
+        description: "Permite reparar armaduras de ouro ferramentas e."
     mcmmo.ability.repair.ironrepair:
-        description: Permite reparar armaduras de ferro ferramentas e.
+        description: "Permite reparar armaduras de ferro ferramentas e."
     mcmmo.ability.repair.leatherrepair:
-        description: Permite reparar armaduras de couro.
+        description: "Permite reparar armaduras de couro."
     mcmmo.ability.repair.othermaterialrepair:
-        description: Permite reparar itens of material type outros.
+        description: "Permite reparar itens of material type outros."
     mcmmo.ability.repair.otherrepair:
-        description: Permite reparar itens of type outros.
+        description: "Permite reparar itens of type outros."
     mcmmo.ability.repair.superrepair:
-        description: Permite acessar Super Reparo bonus.
+        description: "Permite acessar Super Reparo bonus."
     mcmmo.ability.repair.repairmastery:
-        description: Permite acessar Maestria em Reparação.
+        description: "Permite acessar Maestria em Reparação."
     mcmmo.ability.repair.stonerepair:
-        description: Permite reparar pedra ferramentas.
+        description: "Permite reparar pedra ferramentas."
     mcmmo.ability.repair.stringrepair:
-        description: Permite reparar arco and vara de pesca.
+        description: "Permite reparar arco and vara de pesca."
     mcmmo.ability.repair.toolrepair:
-        description: Permite reparar ferramentas.
+        description: "Permite reparar ferramentas."
     mcmmo.ability.repair.woodrepair:
-        description: Permite reparar madeira ferramentas.
+        description: "Permite reparar madeira ferramentas."
     mcmmo.ability.salvage.*:
         default: false
-        description: Permite usar todas as habilidades de Recuperação.
+        description: "Permite usar todas as habilidades de Recuperação."
         children:
             mcmmo.ability.salvage.all: true
     mcmmo.ability.salvage.all:
-        description: Permite usar todas as habilidades de Fundição.
+        description: "Permite usar todas as habilidades de Fundição."
         children:
             mcmmo.ability.salvage.scrapcollector: true
             mcmmo.ability.salvage.arcanesalvage: true
@@ -601,79 +601,79 @@ permissions:
             mcmmo.ability.salvage.toolsalvage: true
             mcmmo.ability.salvage.woodsalvage: true
     mcmmo.ability.salvage.scrapcollector:
-        description: Permite usar a habilidade Coletor de Sucata.
+        description: "Permite usar a habilidade Coletor de Sucata."
     mcmmo.ability.salvage.arcanesalvage:
-        description: Permite usar a habilidade Recuperação Arcana.
+        description: "Permite usar a habilidade Recuperação Arcana."
     mcmmo.ability.salvage.armorsalvage:
-        description: Permite recuperar armaduras.
+        description: "Permite recuperar armaduras."
     mcmmo.ability.salvage.netheritesalvage:
-        description: Permite recuperar armaduras de Netherita ferramentas e.
+        description: "Permite recuperar armaduras de Netherita ferramentas e."
     mcmmo.ability.salvage.diamondsalvage:
-        description: Permite recuperar armaduras de diamante ferramentas e.
+        description: "Permite recuperar armaduras de diamante ferramentas e."
     mcmmo.ability.salvage.goldsalvage:
-        description: Permite recuperar armaduras de ouro ferramentas e.
+        description: "Permite recuperar armaduras de ouro ferramentas e."
     mcmmo.ability.salvage.coppersalvage:
-        description: Permite recuperar armaduras de cobre ferramentas e.
+        description: "Permite recuperar armaduras de cobre ferramentas e."
     mcmmo.ability.salvage.ironsalvage:
-        description: Permite recuperar armaduras de ferro ferramentas e.
+        description: "Permite recuperar armaduras de ferro ferramentas e."
     mcmmo.ability.salvage.leathersalvage:
-        description: Permite recuperar armaduras de couro.
+        description: "Permite recuperar armaduras de couro."
     mcmmo.ability.salvage.othermaterialsalvage:
-        description: Permite recuperar itens of material type outros.
+        description: "Permite recuperar itens of material type outros."
     mcmmo.ability.salvage.othersalvage:
-        description: Permite recuperar itens of type outros.
+        description: "Permite recuperar itens of type outros."
     mcmmo.ability.salvage.stonesalvage:
-        description: Permite recuperar pedra ferramentas.
+        description: "Permite recuperar pedra ferramentas."
     mcmmo.ability.salvage.stringsalvage:
-        description: Permite recuperar arco and vara de pesca.
+        description: "Permite recuperar arco and vara de pesca."
     mcmmo.ability.salvage.toolsalvage:
-        description: Permite recuperar ferramentas.
+        description: "Permite recuperar ferramentas."
     mcmmo.ability.salvage.woodsalvage:
-        description: Permite recuperar madeira ferramentas.
+        description: "Permite recuperar madeira ferramentas."
     mcmmo.ability.smelting.*:
         default: false
-        description: Permite usar todas as habilidades de Fundição.
+        description: "Permite usar todas as habilidades de Fundição."
         children:
             mcmmo.ability.smelting.all: true
     mcmmo.ability.smelting.all:
-        description: Permite usar todas as habilidades de Fundição.
+        description: "Permite usar todas as habilidades de Fundição."
         children:
             mcmmo.ability.smelting.secondsmelt: true
             mcmmo.ability.smelting.fluxmining: true
             mcmmo.ability.smelting.fuelefficiency: true
             mcmmo.ability.smelting.vanillaxpboost: true
     mcmmo.ability.smelting.fluxmining:
-        description: Permite usar a habilidade Mineração por Fluxo.
+        description: "Permite usar a habilidade Mineração por Fluxo."
     mcmmo.ability.smelting.fuelefficiency:
-        description: Permite usar a habilidade Eficiência de Combustível.
+        description: "Permite usar a habilidade Eficiência de Combustível."
     mcmmo.ability.smelting.secondsmelt:
-        description: Permite usar a habilidade Segunda Fundição.
+        description: "Permite usar a habilidade Segunda Fundição."
     mcmmo.ability.smelting.vanillaxpboost:
-        description: Permite receber o bônus de XP padrão de Fundição.
+        description: "Permite receber o bônus de XP padrão de Fundição."
     mcmmo.ability.spears.*:
         default: false
-        description: Permite usar todas as habilidades de Spear.
+        description: "Permite usar todas as habilidades de Spear."
         children:
             mcmmo.ability.spears.all: true
     mcmmo.ability.spears.all:
-        description: Permite usar todas as habilidades de Spear.
+        description: "Permite usar todas as habilidades de Spear."
         children:
             mcmmo.ability.spears.spearslimitbreak: true
             mcmmo.ability.spears.momentum: true
             mcmmo.ability.spears.spearmastery: true
     mcmmo.ability.spears.spearslimitbreak:
-        description: Adiciona dano a Lanças.
+        description: "Adiciona dano a Lanças."
     mcmmo.ability.spears.momentum:
-        description: Permite usar a habilidade Impulso com Lanças.
+        description: "Permite usar a habilidade Impulso com Lanças."
     mcmmo.ability.spears.spearmastery:
-        description: Permite usar a habilidade Maestria com Lanças.
+        description: "Permite usar a habilidade Maestria com Lanças."
     mcmmo.ability.swords.*:
         default: false
-        description: Permite usar todas as habilidades de Espadas.
+        description: "Permite usar todas as habilidades de Espadas."
         children:
             mcmmo.ability.swords.all: true
     mcmmo.ability.swords.all:
-        description: Permite usar todas as habilidades de Espadas.
+        description: "Permite usar todas as habilidades de Espadas."
         children:
             mcmmo.ability.swords.rupture: true
             mcmmo.ability.swords.stab: true
@@ -681,22 +681,22 @@ permissions:
             mcmmo.ability.swords.serratedstrikes: true
             mcmmo.ability.swords.swordslimitbreak: true
     mcmmo.ability.swords.stab:
-        description: Adiciona dano a Espadas.
+        description: "Adiciona dano a Espadas."
     mcmmo.ability.swords.swordslimitbreak:
-        description: Adiciona dano a Espadas.
+        description: "Adiciona dano a Espadas."
     mcmmo.ability.swords.rupture:
-        description: Permite usar a habilidade Sangramento.
+        description: "Permite usar a habilidade Sangramento."
     mcmmo.ability.swords.counterattack:
-        description: Permite usar a habilidade Contra-ataque.
+        description: "Permite usar a habilidade Contra-ataque."
     mcmmo.ability.swords.serratedstrikes:
-        description: Permite usar a habilidade Golpes Serrilhados.
+        description: "Permite usar a habilidade Golpes Serrilhados."
     mcmmo.ability.taming.*:
         default: false
-        description: Permite usar todas as habilidades de Domesticação.
+        description: "Permite usar todas as habilidades de Domesticação."
         children:
             mcmmo.ability.taming.all: true
     mcmmo.ability.taming.all:
-        description: Permite usar todas as habilidades de Domesticação.
+        description: "Permite usar todas as habilidades de Domesticação."
         children:
             mcmmo.ability.taming.beastlore: true
             mcmmo.ability.taming.callofthewild: true
@@ -709,61 +709,61 @@ permissions:
             mcmmo.ability.taming.thickfur: true
             mcmmo.ability.taming.pummel: true
     mcmmo.ability.taming.beastlore:
-        description: Permite usar a habilidade Conhecimento das Criaturas.
+        description: "Permite usar a habilidade Conhecimento das Criaturas."
     mcmmo.ability.taming.callofthewild.*:
         default: false
-        description: Permite usar a habilidade Chamado da Natureza.
+        description: "Permite usar a habilidade Chamado da Natureza."
         children:
             mcmmo.ability.taming.callofthewild: true
     mcmmo.ability.taming.callofthewild:
-        description: Permite acessar Chamado da Natureza habilidades.
+        description: "Permite acessar Chamado da Natureza habilidades."
         children:
             mcmmo.ability.taming.callofthewild.horse: true
             mcmmo.ability.taming.callofthewild.ocelot: true
             mcmmo.ability.taming.callofthewild.wolf: true
     mcmmo.ability.taming.callofthewild.horse:
-        description: Permite jogadores to summon cavalos with Chamado da Natureza.
+        description: "Permite jogadores to summon cavalos with Chamado da Natureza."
     mcmmo.ability.taming.callofthewild.ocelot:
-        description: Permite jogadores to summon jaguatiricas with Chamado da Natureza.
+        description: "Permite jogadores to summon jaguatiricas with Chamado da Natureza."
     mcmmo.ability.taming.callofthewild.wolf:
-        description: Permite jogadores to summon lobos with Chamado da Natureza.
+        description: "Permite jogadores to summon lobos with Chamado da Natureza."
     mcmmo.ability.taming.environmentallyaware:
-        description: Permite usar a habilidade Consciência Ambiental.
+        description: "Permite usar a habilidade Consciência Ambiental."
     mcmmo.ability.taming.fastfoodservice:
-        description: Permite usar a habilidade Serviço de Alimentação Rápida.
+        description: "Permite usar a habilidade Serviço de Alimentação Rápida."
     mcmmo.ability.taming.gore:
-        description: Permite usar a habilidade Gore.
+        description: "Permite usar a habilidade Gore."
     mcmmo.ability.taming.holyhound:
-        description: Permite usar a habilidade Cão Sagrado.
+        description: "Permite usar a habilidade Cão Sagrado."
     mcmmo.ability.taming.sharpenedclaws:
-        description: Permite usar a habilidade Garras Afiadas.
+        description: "Permite usar a habilidade Garras Afiadas."
     mcmmo.ability.taming.shockproof:
-        description: Permite usar a habilidade Resistência a Choques.
+        description: "Permite usar a habilidade Resistência a Choques."
     mcmmo.ability.taming.thickfur:
-        description: Permite usar a habilidade Pelagem Espessa.
+        description: "Permite usar a habilidade Pelagem Espessa."
     mcmmo.ability.taming.pummel:
-        description: Permite usar a habilidade Golpe Brutal.
+        description: "Permite usar a habilidade Golpe Brutal."
     mcmmo.ability.tridents.*:
         default: false
-        description: Permite usar todas as habilidades de Trident.
+        description: "Permite usar todas as habilidades de Trident."
         children:
             mcmmo.ability.tridents.all: true
     mcmmo.ability.tridents.all:
-        description: Permite usar todas as habilidades de Trident.
+        description: "Permite usar todas as habilidades de Trident."
         children:
             mcmmo.ability.tridents.impale: true
             mcmmo.ability.tridents.tridentslimitbreak: true
     mcmmo.ability.tridents.impale:
-        description: Permite usar a habilidade Tridentes Empalar.
+        description: "Permite usar a habilidade Tridentes Empalar."
     mcmmo.ability.tridents.tridentslimitbreak:
-        description: Adiciona dano a Tridentes.
+        description: "Adiciona dano a Tridentes."
     mcmmo.ability.unarmed.*:
         default: false
-        description: Permite usar todas as habilidades de Combate Desarmado.
+        description: "Permite usar todas as habilidades de Combate Desarmado."
         children:
             mcmmo.ability.unarmed.all: true
     mcmmo.ability.unarmed.all:
-        description: Permite usar todas as habilidades de Combate Desarmado.
+        description: "Permite usar todas as habilidades de Combate Desarmado."
         children:
             mcmmo.ability.unarmed.berserk: true
             mcmmo.ability.unarmed.blockcracker: true
@@ -773,26 +773,26 @@ permissions:
             mcmmo.ability.unarmed.irongrip: true
             mcmmo.ability.unarmed.unarmedlimitbreak: true
     mcmmo.ability.unarmed.unarmedlimitbreak:
-        description: Adiciona dano a Combate Desarmado attacks.
+        description: "Adiciona dano a Combate Desarmado attacks."
     mcmmo.ability.unarmed.berserk:
-        description: Permite usar a habilidade Frenesi.
+        description: "Permite usar a habilidade Frenesi."
     mcmmo.ability.unarmed.blockcracker:
-        description: Permite usar a habilidade Quebra-Blocos.
+        description: "Permite usar a habilidade Quebra-Blocos."
     mcmmo.ability.unarmed.steelarmstyle:
-        description: Permite causar dano adicional com a habilidade Estilo Braço de Aço.
+        description: "Permite causar dano adicional com a habilidade Estilo Braço de Aço."
     mcmmo.ability.unarmed.arrowdeflect:
-        description: Permite usar a habilidade Desvio de Flechas.
+        description: "Permite usar a habilidade Desvio de Flechas."
     mcmmo.ability.unarmed.disarm:
-        description: Permite usar a habilidade Desarmar.
+        description: "Permite usar a habilidade Desarmar."
     mcmmo.ability.unarmed.irongrip:
-        description: Permite usar a habilidade Pegada de Ferro.
+        description: "Permite usar a habilidade Pegada de Ferro."
     mcmmo.ability.woodcutting.*:
         default: false
-        description: Permite usar todas as habilidades de Lenhador.
+        description: "Permite usar todas as habilidades de Lenhador."
         children:
             mcmmo.ability.woodcutting.all: true
     mcmmo.ability.woodcutting.all:
-        description: Permite usar todas as habilidades de Lenhador.
+        description: "Permite usar todas as habilidades de Lenhador."
         children:
             mcmmo.ability.woodcutting.harvestlumber: true
             mcmmo.ability.woodcutting.splinter: true
@@ -803,35 +803,35 @@ permissions:
             mcmmo.ability.woodcutting.treefeller: true
             mcmmo.ability.woodcutting.cleancuts: true
     mcmmo.ability.woodcutting.cleancuts:
-        description: Permite acessar a progressão avançada de Lenhador.
+        description: "Permite acessar a progressão avançada de Lenhador."
     mcmmo.ability.woodcutting.knockonwood:
-        description: Permite usar a habilidade secundária Golpe na Madeira.
+        description: "Permite usar a habilidade secundária Golpe na Madeira."
     mcmmo.ability.woodcutting.splinter:
-        description: Permite acessar Lasca.
+        description: "Permite acessar Lasca."
     mcmmo.ability.woodcutting.barksurgeon:
-        description: Permite acessar Cirurgião da Casca.
+        description: "Permite acessar Cirurgião da Casca."
     mcmmo.ability.woodcutting.naturesbounty:
-        description: Permite acessar Dádiva da Natureza.
+        description: "Permite acessar Dádiva da Natureza."
     mcmmo.ability.woodcutting.harvestlumber:
-        description: Permite obter itens em dobro ao realizar a atividade: Lenhador.
+        description: "Permite obter itens em dobro ao realizar a atividade: Lenhador."
     mcmmo.ability.woodcutting.leafblower:
-        description: Permite usar a habilidade Soprador de Folhas.
+        description: "Permite usar a habilidade Soprador de Folhas."
     mcmmo.ability.woodcutting.treefeller:
-        description: Permite usar a habilidade Derrubada de Árvores.
+        description: "Permite usar a habilidade Derrubada de Árvores."
     mcmmo.admin:
         default: false
-        description: Inclui acesso a todos os recursos do mcMMO.
+        description: "Inclui acesso a todos os recursos do mcMMO."
         children:
             mcmmo.commands.mcconvert.all: true
             mcmmo.commands.xprate.all: true
     mcmmo.bypass.*:
         default: false
-        description: Inclui todas as permissões de acesso irrestrito.
+        description: "Inclui todas as permissões de acesso irrestrito."
         children:
             mcmmo.bypass.all: true
     mcmmo.bypass.all:
         default: false
-        description: Inclui todas as permissões de acesso irrestrito.
+        description: "Inclui todas as permissões de acesso irrestrito."
         children:
             mcmmo.bypass.partylimit: true
             mcmmo.bypass.arcanebypass: true
@@ -840,45 +840,45 @@ permissions:
             mcmmo.commands.inspect.hidden: true
     mcmmo.bypass.partylimit:
         default: false
-        description: Permite ignorar os limites de tamanho dos grupos definidos no servidor.
+        description: "Permite ignorar os limites de tamanho dos grupos definidos no servidor."
     mcmmo.bypass.arcanebypass:
         default: false
-        description: Permite ignorar as restrições da Reparação Arcana, impedindo a perda de encantamentos.
+        description: "Permite ignorar as restrições da Reparação Arcana, impedindo a perda de encantamentos."
     mcmmo.bypass.hardcoremode:
         default: false
-        description: Permite ignorar as penalidades negativas do modo Hardcore.
+        description: "Permite ignorar as penalidades negativas do modo Hardcore."
     mcmmo.chat.*:
         default: false
-        description: Inclui todas as permissões de chat do mcMMO. (Atenção: inclui o chat da administração.)
+        description: "Inclui todas as permissões de chat do mcMMO. (Atenção: inclui o chat da administração.)"
         children:
             mcmmo.chat.all: true
     mcmmo.chat.all:
-        description: Inclui todas as permissões de chat do mcMMO. (Atenção: inclui o chat da administração.)
+        description: "Inclui todas as permissões de chat do mcMMO. (Atenção: inclui o chat da administração.)"
         children:
             mcmmo.chat.adminchat: true
             mcmmo.chat.partychat: true
             mcmmo.chat.colors: true
     mcmmo.chat.adminchat:
-        description: Permite participar do chat da administração.
+        description: "Permite participar do chat da administração."
     mcmmo.chat.partychat:
-        description: Permite participar do chat de grupo.
+        description: "Permite participar do chat de grupo."
     mcmmo.chat.colors:
-        description: Permite que jogadores usem códigos de cor, como &a ou [[GREEN]], nos canais de chat do mcMMO.
+        description: "Permite que jogadores usem códigos de cor, como &a ou [[GREEN]], nos canais de chat do mcMMO."
     mcmmo.motd:
-        description: Permite acessar a mensagem do dia do servidor.
+        description: "Permite acessar a mensagem do dia do servidor."
     mcmmo.commands.*:
         default: false
-        description: Inclui todas as permissões de comandos do mcMMO.
+        description: "Inclui todas as permissões de comandos do mcMMO."
         children:
             mcmmo.commands.all: true
     mcmmo.commands.all:
         default: false
-        description: Inclui todas as permissões de comandos do mcMMO.
+        description: "Inclui todas as permissões de comandos do mcMMO."
         children:
             mcmmo.commands.defaults: true
             mcmmo.commands.defaultsop: true
     mcmmo.commands.defaults:
-        description: Inclui todas as permissões padrão de comandos do mcMMO.
+        description: "Inclui todas as permissões padrão de comandos do mcMMO."
         children:
             mcmmo.commands.mmoinfo: true
             mcmmo.commands.acrobatics: true
@@ -915,7 +915,7 @@ permissions:
             mcmmo.commands.mmopower: true
             mcmmo.commands.xprate.show: true
     mcmmo.commands.defaultsop:
-        description: Inclui todas as permissões de comandos do mcMMO destinadas a operadores.
+        description: "Inclui todas as permissões de comandos do mcMMO destinadas a operadores."
         children:
             mcmmo.commands.addlevels: true
             mcmmo.commands.addlevels.others: true
@@ -945,130 +945,130 @@ permissions:
             #            mcmmo.commands.vampirism.all: true
             mcmmo.commands.xprate.all: true
     mcmmo.commands.acrobatics:
-        description: Permite usar o comando /acrobatics.
+        description: "Permite usar o comando /acrobatics."
     mcmmo.commands.addlevels:
-        description: Permite usar o comando /addlevels.
+        description: "Permite usar o comando /addlevels."
     mcmmo.commands.addlevels.others:
-        description: Permite usar o comando /addlevels para outros jogadores.
+        description: "Permite usar o comando /addlevels para outros jogadores."
     mcmmo.commands.addxp:
-        description: Permite usar o comando /addxp.
+        description: "Permite usar o comando /addxp."
     mcmmo.commands.addxp.others:
-        description: Permite usar o comando /addxp para outros jogadores.
+        description: "Permite usar o comando /addxp para outros jogadores."
     mcmmo.commands.alchemy:
-        description: Permite usar o comando /alchemy.
+        description: "Permite usar o comando /alchemy."
     mcmmo.commands.archery:
-        description: Permite usar o comando /archery.
+        description: "Permite usar o comando /archery."
     mcmmo.commands.axes:
-        description: Permite usar o comando /axes.
+        description: "Permite usar o comando /axes."
     mcmmo.commands.crossbows:
-        description: Permite usar o comando /crossbows.
+        description: "Permite usar o comando /crossbows."
     mcmmo.commands.excavation:
-        description: Permite usar o comando /excavation.
+        description: "Permite usar o comando /excavation."
     mcmmo.commands.fishing:
-        description: Permite usar o comando /fishing.
+        description: "Permite usar o comando /fishing."
     mcmmo.commands.herbalism:
-        description: Permite usar o comando /herbalism.
+        description: "Permite usar o comando /herbalism."
     mcmmo.commands.tridents:
-        description: Permite usar o comando /tridents.
+        description: "Permite usar o comando /tridents."
     mcmmo.commands.inspect.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.inspect.
+        description: "Inclui todas as permissões de mcmmo.commands.inspect."
         children:
             mcmmo.commands.inspect.all: true
     mcmmo.commands.inspect.all:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.inspect.
+        description: "Inclui todas as permissões de mcmmo.commands.inspect."
         children:
             mcmmo.commands.inspect: true
             mcmmo.commands.inspect.far: true
             mcmmo.commands.inspect.hidden: true
     mcmmo.commands.inspect:
-        description: Permite usar o comando /inspect.
+        description: "Permite usar o comando /inspect."
     mcmmo.commands.inspect.far:
-        description: Permite usar o comando /inspect para jogadores distantes ou desconectados.
+        description: "Permite usar o comando /inspect para jogadores distantes ou desconectados."
     mcmmo.commands.inspect.hidden:
-        description: Permite usar o comando /inspect para jogadores ocultos.
+        description: "Permite usar o comando /inspect para jogadores ocultos."
     mcmmo.commands.mcability:
-        description: Permite usar o comando /mcability.
+        description: "Permite usar o comando /mcability."
     mcmmo.commands.mcability.others:
-        description: Permite usar o comando /mcability para outros jogadores.
+        description: "Permite usar o comando /mcability para outros jogadores."
     mcmmo.commands.mcconvert.*:
         default: false
-        description: Permite usar os comandos /mcconvert.
+        description: "Permite usar os comandos /mcconvert."
         children:
             mcmmo.commands.mcconvert.all: true
     mcmmo.commands.mcconvert.all:
-        description: Permite usar os comandos /mcconvert.
+        description: "Permite usar os comandos /mcconvert."
         children:
             mcmmo.commands.mcconvert.database: true
             mcmmo.commands.mcconvert.experience: true
     mcmmo.commands.mcconvert.database:
-        description: Permite usar o comando /mcconvert para bancos de dados.
+        description: "Permite usar o comando /mcconvert para bancos de dados."
     mcmmo.commands.mcconvert.experience:
-        description: Permite usar o comando /mcconvert para experiência.
+        description: "Permite usar o comando /mcconvert para experiência."
     mcmmo.commands.mccooldown:
-        description: Permite usar o comando /mccooldowns.
+        description: "Permite usar o comando /mccooldowns."
     mcmmo.commands.mcgod:
-        description: Permite usar o comando /mcgod.
+        description: "Permite usar o comando /mcgod."
     mcmmo.commands.mcgod.others:
-        description: Permite usar o comando /mcgod para outros jogadores.
+        description: "Permite usar o comando /mcgod para outros jogadores."
     mcmmo.commands.mcchatspy:
-        description: Permite usar o comando /mcchatspy.
+        description: "Permite usar o comando /mcchatspy."
     mcmmo.commands.mcchatspy.others:
-        description: Permite usar o comando /mcchatspy para outros jogadores.
+        description: "Permite usar o comando /mcchatspy para outros jogadores."
     mcmmo.commands.mclevelupsound:
-        description: Permite usar o comando /mclevelupsound.
+        description: "Permite usar o comando /mclevelupsound."
     mcmmo.commands.mcmmo.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.mcmmo.
+        description: "Inclui todas as permissões de mcmmo.commands.mcmmo."
         children:
             mcmmo.commands.mcmmo.all: true
     mcmmo.commands.mcmmo.all:
-        description: Inclui todas as permissões de mcmmo.commands.mcmmo.
+        description: "Inclui todas as permissões de mcmmo.commands.mcmmo."
         children:
             mcmmo.commands.mcmmo.description: true
             mcmmo.commands.mcmmo.help: true
     mcmmo.commands.mcmmo.description:
-        description: Permite usar o comando /mcmmo.
+        description: "Permite usar o comando /mcmmo."
     mcmmo.commands.mcmmo.help:
-        description: Permite usar o comando /mcmmo help.
+        description: "Permite usar o comando /mcmmo help."
     mcmmo.commands.mcnotify:
-        description: Permite usar o comando /mcnotify.
+        description: "Permite usar o comando /mcnotify."
     mcmmo.commands.mcpurge:
-        description: Permite usar o comando /mcpurge.
+        description: "Permite usar o comando /mcpurge."
     mcmmo.commands.mcrank:
-        description: Permite usar o comando /mcrank.
+        description: "Permite usar o comando /mcrank."
     mcmmo.commands.mcrank.others.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.mcrank.others.
+        description: "Inclui todas as permissões de mcmmo.commands.mcrank.others."
         children:
             mcmmo.commands.mcrank.others.all: true
     mcmmo.commands.mcrank.others.all:
-        description: Inclui todas as permissões de mcmmo.commands.mcrank.others.
+        description: "Inclui todas as permissões de mcmmo.commands.mcrank.others."
         children:
             mcmmo.commands.mcrank.others: true
             mcmmo.commands.mcrank.others.far: true
     mcmmo.commands.mcrank.others:
-        description: Permite usar o comando /mcrank para outros jogadores.
+        description: "Permite usar o comando /mcrank para outros jogadores."
     mcmmo.commands.mcrank.others.far:
-        description: Permite usar o comando /mcrank para jogadores distantes.
+        description: "Permite usar o comando /mcrank para jogadores distantes."
     mcmmo.commands.mcrefresh:
-        description: Permite usar o comando /mcrefresh.
+        description: "Permite usar o comando /mcrefresh."
     mcmmo.commands.mcrefresh.others:
-        description: Permite usar o comando /mcrefresh para outros jogadores.
+        description: "Permite usar o comando /mcrefresh para outros jogadores."
     mcmmo.commands.mcremove:
-        description: Permite usar o comando /mcremove.
+        description: "Permite usar o comando /mcremove."
     mcmmo.commands.mcscoreboard:
-        description: Permite usar o comando /mcscoreboard.
+        description: "Permite usar o comando /mcscoreboard."
     mcmmo.commands.mcstats:
-        description: Permite usar o comando /mcstats.
+        description: "Permite usar o comando /mcstats."
     mcmmo.commands.mctop.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.mctop.
+        description: "Inclui todas as permissões de mcmmo.commands.mctop."
         children:
             mcmmo.commands.mctop.all: true
     mcmmo.commands.mctop.all:
-        description: Inclui todas as permissões de mcmmo.commands.mctop.
+        description: "Inclui todas as permissões de mcmmo.commands.mctop."
         children:
             mcmmo.commands.mctop: true
             mcmmo.commands.mctop.acrobatics: true
@@ -1091,63 +1091,63 @@ permissions:
             mcmmo.commands.mctop.unarmed: true
             mcmmo.commands.mctop.woodcutting: true
     mcmmo.commands.mctop:
-        description: Permite usar o comando /mctop.
+        description: "Permite usar o comando /mctop."
     mcmmo.commands.mctop.acrobatics:
-        description: Permite usar o comando /mctop para Acrobacia.
+        description: "Permite usar o comando /mctop para Acrobacia."
     mcmmo.commands.mctop.alchemy:
-        description: Permite usar o comando /mctop para Alquimia.
+        description: "Permite usar o comando /mctop para Alquimia."
     mcmmo.commands.mctop.archery:
-        description: Permite usar o comando /mctop para Arquearia.
+        description: "Permite usar o comando /mctop para Arquearia."
     mcmmo.commands.mctop.axes:
-        description: Permite usar o comando /mctop para Machados.
+        description: "Permite usar o comando /mctop para Machados."
     mcmmo.commands.mctop.crossbows:
-        description: Permite usar o comando /mctop para Bestas.
+        description: "Permite usar o comando /mctop para Bestas."
     mcmmo.commands.mctop.excavation:
-        description: Permite usar o comando /mctop para Escavação.
+        description: "Permite usar o comando /mctop para Escavação."
     mcmmo.commands.mctop.fishing:
-        description: Permite usar o comando /mctop para Pesca.
+        description: "Permite usar o comando /mctop para Pesca."
     mcmmo.commands.mctop.herbalism:
-        description: Permite usar o comando /mctop para Herbalismo.
+        description: "Permite usar o comando /mctop para Herbalismo."
     mcmmo.commands.mctop.maces:
-        description: Permite usar o comando /mctop para Maças.
+        description: "Permite usar o comando /mctop para Maças."
     mcmmo.commands.mctop.mining:
-        description: Permite usar o comando /mctop para Mineração.
+        description: "Permite usar o comando /mctop para Mineração."
     mcmmo.commands.mctop.repair:
-        description: Permite usar o comando /mctop para Reparação.
+        description: "Permite usar o comando /mctop para Reparação."
     mcmmo.commands.mctop.salvage:
-        description: Permite usar o comando /mctop para Recuperação.
+        description: "Permite usar o comando /mctop para Recuperação."
     mcmmo.commands.mctop.smelting:
-        description: Permite usar o comando /mctop para Fundição.
+        description: "Permite usar o comando /mctop para Fundição."
     mcmmo.commands.mctop.spears:
-        description: Permite usar o comando /mctop para Lanças.
+        description: "Permite usar o comando /mctop para Lanças."
     mcmmo.commands.mctop.swords:
-        description: Permite usar o comando /mctop para Espadas.
+        description: "Permite usar o comando /mctop para Espadas."
     mcmmo.commands.mctop.taming:
-        description: Permite usar o comando /mctop para Domesticação.
+        description: "Permite usar o comando /mctop para Domesticação."
     mcmmo.commands.mctop.tridents:
-        description: Permite usar o comando /mctop para Tridentes.
+        description: "Permite usar o comando /mctop para Tridentes."
     mcmmo.commands.mctop.unarmed:
-        description: Permite usar o comando /mctop para Combate Desarmado.
+        description: "Permite usar o comando /mctop para Combate Desarmado."
     mcmmo.commands.mctop.woodcutting:
-        description: Permite usar o comando /mctop para Lenhador.
+        description: "Permite usar o comando /mctop para Lenhador."
     mcmmo.commands.mining:
-        description: Permite usar o comando /mining.
+        description: "Permite usar o comando /mining."
     mcmmo.commands.mmoedit:
-        description: Permite usar o comando /mmoedit.
+        description: "Permite usar o comando /mmoedit."
     mcmmo.commands.mmoedit.others:
-        description: Permite usar o comando /mmoedit para outros jogadores.
+        description: "Permite usar o comando /mmoedit para outros jogadores."
     mcmmo.commands.mmoshowdb:
-        description: Permite usar o comando /mmoshowdb.
+        description: "Permite usar o comando /mmoshowdb."
     mcmmo.commands.mhd:
         default: false
-        description: Permite usar o comando /mhd.
+        description: "Permite usar o comando /mhd."
     mcmmo.commands.party.*:
         default: false
-        description: Inclui todas as permissões dos comandos de grupo do mcMMO.
+        description: "Inclui todas as permissões dos comandos de grupo do mcMMO."
         children:
             mcmmo.commands.party.all: true
     mcmmo.commands.party.all:
-        description: Inclui todas as permissões dos comandos de grupo do mcMMO.
+        description: "Inclui todas as permissões dos comandos de grupo do mcMMO."
         children:
             mcmmo.commands.party: true
             mcmmo.commands.party.accept: true
@@ -1170,57 +1170,57 @@ permissions:
             mcmmo.commands.party.unlock: true
             mcmmo.commands.party.alliance: true
     mcmmo.commands.party:
-        description: Permite usar o comando /party.
+        description: "Permite usar o comando /party."
     mcmmo.commands.party.accept:
-        description: Permite usar o comando /party accept.
+        description: "Permite usar o comando /party accept."
     mcmmo.commands.party.chat:
-        description: Permissão auxiliar para mcmmo.chat.partychat.
+        description: "Permissão auxiliar para mcmmo.chat.partychat."
         children:
             mcmmo.chat.partychat: true
     mcmmo.commands.party.create:
-        description: Permite usar o comando /party create.
+        description: "Permite usar o comando /party create."
     mcmmo.commands.party.disband:
-        description: Permite usar o comando /party disband.
+        description: "Permite usar o comando /party disband."
     mcmmo.commands.party.xpshare:
-        description: Permite usar o comando /party xpshare.
+        description: "Permite usar o comando /party xpshare."
     mcmmo.commands.party.help:
-        description: Permite usar o comando /party help.
+        description: "Permite usar o comando /party help."
     mcmmo.commands.party.info:
-        description: Permite usar o comando /party info.
+        description: "Permite usar o comando /party info."
     mcmmo.commands.party.invite:
-        description: Permite usar o comando /party invite.
+        description: "Permite usar o comando /party invite."
     mcmmo.commands.party.itemshare:
-        description: Permite usar o comando /party itemshare.
+        description: "Permite usar o comando /party itemshare."
     mcmmo.commands.party.join:
-        description: Permite usar o comando /party join.
+        description: "Permite usar o comando /party join."
     mcmmo.commands.party.kick:
-        description: Permite usar o comando /party kick.
+        description: "Permite usar o comando /party kick."
     mcmmo.commands.party.lock:
-        description: Permite usar o comando /party lock.
+        description: "Permite usar o comando /party lock."
     mcmmo.commands.party.owner:
-        description: Permite usar o comando /party owner.
+        description: "Permite usar o comando /party owner."
     mcmmo.commands.party.password:
-        description: Permite usar o comando /party password.
+        description: "Permite usar o comando /party password."
     mcmmo.commands.party.quit:
-        description: Permite usar o comando /party quit.
+        description: "Permite usar o comando /party quit."
     mcmmo.commands.party.rename:
-        description: Permite usar o comando /party rename.
+        description: "Permite usar o comando /party rename."
     mcmmo.commands.party.teleport:
-        description: Permissão auxiliar para mcmmo.commands.ptp.
+        description: "Permissão auxiliar para mcmmo.commands.ptp."
         children:
             mcmmo.commands.ptp: true
     mcmmo.commands.party.unlock:
-        description: Permite usar o comando /party unlock.
+        description: "Permite usar o comando /party unlock."
     mcmmo.commands.party.alliance:
-        description: Permite usar o comando /party alliance.
+        description: "Permite usar o comando /party alliance."
     mcmmo.commands.ptp.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.ptp.
+        description: "Inclui todas as permissões de mcmmo.commands.ptp."
         children:
             mcmmo.commands.ptp.all: true
     mcmmo.commands.ptp.all:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.ptp.
+        description: "Inclui todas as permissões de mcmmo.commands.ptp."
         children:
             mcmmo.commands.ptp: true
             mcmmo.commands.ptp.send: true
@@ -1229,31 +1229,31 @@ permissions:
             mcmmo.commands.ptp.toggle: true
             mcmmo.commands.ptp.world.all: true
     mcmmo.commands.ptp:
-        description: Permite usar o comando /ptp.
+        description: "Permite usar o comando /ptp."
     mcmmo.commands.ptp.send:
-        description: Permite usar o comando /ptp <player>.
+        description: "Permite usar o comando /ptp <player>."
     mcmmo.commands.ptp.accept:
-        description: Permite usar o comando /ptp accept.
+        description: "Permite usar o comando /ptp accept."
     mcmmo.commands.ptp.acceptall:
-        description: Permite usar o comando /ptp acceptall.
+        description: "Permite usar o comando /ptp acceptall."
     mcmmo.commands.ptp.toggle:
-        description: Permite usar o comando /ptp toggle.
+        description: "Permite usar o comando /ptp toggle."
     mcmmo.commands.ptp.world.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.ptp.world.
+        description: "Inclui todas as permissões de mcmmo.commands.ptp.world."
         children:
             mcmmo.commands.ptp.world.all: true
     mcmmo.commands.ptp.world.all:
-        description: Inclui todas as permissões de mcmmo.commands.ptp.world.
+        description: "Inclui todas as permissões de mcmmo.commands.ptp.world."
     mcmmo.commands.repair:
-        description: Permite usar o comando /repair.
+        description: "Permite usar o comando /repair."
     mcmmo.commands.skillreset.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.skillreset.
+        description: "Inclui todas as permissões de mcmmo.commands.skillreset."
         children:
             mcmmo.commands.skillreset.all: true
     mcmmo.commands.skillreset.all:
-        description: Inclui todas as permissões de mcmmo.commands.skillreset.
+        description: "Inclui todas as permissões de mcmmo.commands.skillreset."
         children:
             mcmmo.commands.skillreset: true
             mcmmo.commands.skillreset.acrobatics: true
@@ -1277,38 +1277,38 @@ permissions:
             mcmmo.commands.skillreset.tridents: true
             mcmmo.commands.skillreset.maces: true
     mcmmo.commands.skillreset:
-        description: Permite usar o comando /skillreset.
+        description: "Permite usar o comando /skillreset."
     mcmmo.commands.skillreset.acrobatics:
-        description: Permite usar o comando /skillreset para Acrobacia.
+        description: "Permite usar o comando /skillreset para Acrobacia."
     mcmmo.commands.skillreset.alchemy:
-        description: Permite usar o comando /skillreset para Alquimia.
+        description: "Permite usar o comando /skillreset para Alquimia."
     mcmmo.commands.skillreset.archery:
-        description: Permite usar o comando /skillreset para Arquearia.
+        description: "Permite usar o comando /skillreset para Arquearia."
     mcmmo.commands.skillreset.axes:
-        description: Permite usar o comando /skillreset para Machados.
+        description: "Permite usar o comando /skillreset para Machados."
     mcmmo.commands.skillreset.excavation:
-        description: Permite usar o comando /skillreset para Escavação.
+        description: "Permite usar o comando /skillreset para Escavação."
     mcmmo.commands.skillreset.fishing:
-        description: Permite usar o comando /skillreset para Pesca.
+        description: "Permite usar o comando /skillreset para Pesca."
     mcmmo.commands.skillreset.herbalism:
-        description: Permite usar o comando /skillreset para Herbalismo.
+        description: "Permite usar o comando /skillreset para Herbalismo."
     mcmmo.commands.skillreset.mining:
-        description: Permite usar o comando /skillreset para Mineração.
+        description: "Permite usar o comando /skillreset para Mineração."
     mcmmo.commands.skillreset.crossbows:
-        description: Permite usar o comando /skillreset para Bestas.
+        description: "Permite usar o comando /skillreset para Bestas."
     mcmmo.commands.skillreset.tridents:
-        description: Permite usar o comando /skillreset para Tridentes.
+        description: "Permite usar o comando /skillreset para Tridentes."
     mcmmo.commands.skillreset.spears:
-        description: Permite usar o comando /skillreset para Lanças.
+        description: "Permite usar o comando /skillreset para Lanças."
     mcmmo.commands.skillreset.maces:
-        description: Permite usar o comando /skillreset para Maças.
+        description: "Permite usar o comando /skillreset para Maças."
     mcmmo.commands.skillreset.others.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.skillreset.others.
+        description: "Inclui todas as permissões de mcmmo.commands.skillreset.others."
         children:
             mcmmo.commands.skillreset.others.all: true
     mcmmo.commands.skillreset.others.all:
-        description: Inclui todas as permissões de mcmmo.commands.skillreset.others.
+        description: "Inclui todas as permissões de mcmmo.commands.skillreset.others."
         children:
             mcmmo.commands.skillreset.others: true
             mcmmo.commands.skillreset.others.acrobatics: true
@@ -1331,123 +1331,123 @@ permissions:
             mcmmo.commands.skillreset.others.tridents: true
             mcmmo.commands.skillreset.others.maces: true
     mcmmo.commands.skillreset.others:
-        description: Permite usar o comando /skillreset para outros jogadores.
+        description: "Permite usar o comando /skillreset para outros jogadores."
     mcmmo.commands.skillreset.others.acrobatics:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Acrobacia.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Acrobacia."
     mcmmo.commands.skillreset.others.alchemy:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Alquimia.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Alquimia."
     mcmmo.commands.skillreset.others.archery:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Arquearia.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Arquearia."
     mcmmo.commands.skillreset.others.axes:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Machados.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Machados."
     mcmmo.commands.skillreset.others.excavation:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Escavação.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Escavação."
     mcmmo.commands.skillreset.others.fishing:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Pesca.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Pesca."
     mcmmo.commands.skillreset.others.herbalism:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Herbalismo.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Herbalismo."
     mcmmo.commands.skillreset.others.mining:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Mineração.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Mineração."
     mcmmo.commands.skillreset.others.repair:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Reparação.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Reparação."
     mcmmo.commands.skillreset.others.salvage:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Recuperação.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Recuperação."
     mcmmo.commands.skillreset.others.smelting:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Fundição.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Fundição."
     mcmmo.commands.skillreset.others.spears:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Lanças.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Lanças."
     mcmmo.commands.skillreset.others.swords:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Espadas.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Espadas."
     mcmmo.commands.skillreset.others.taming:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Domesticação.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Domesticação."
     mcmmo.commands.skillreset.others.unarmed:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Combate Desarmado.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Combate Desarmado."
     mcmmo.commands.skillreset.others.woodcutting:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Lenhador.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Lenhador."
     mcmmo.commands.skillreset.others.crossbows:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Bestas.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Bestas."
     mcmmo.commands.skillreset.others.tridents:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Tridentes.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Tridentes."
     mcmmo.commands.skillreset.others.maces:
-        description: Permite usar o comando /skillreset para outros jogadores na habilidade Maças.
+        description: "Permite usar o comando /skillreset para outros jogadores na habilidade Maças."
     mcmmo.commands.skillreset.repair:
-        description: Permite usar o comando /skillreset para Reparação.
+        description: "Permite usar o comando /skillreset para Reparação."
     mcmmo.commands.skillreset.salvage:
-        description: Permite usar o comando /skillreset para Fundição.
+        description: "Permite usar o comando /skillreset para Fundição."
     mcmmo.commands.skillreset.smelting:
-        description: Permite usar o comando /skillreset para Fundição.
+        description: "Permite usar o comando /skillreset para Fundição."
     mcmmo.commands.skillreset.swords:
-        description: Permite usar o comando /skillreset para Espadas.
+        description: "Permite usar o comando /skillreset para Espadas."
     mcmmo.commands.skillreset.taming:
-        description: Permite usar o comando /skillreset para Domesticação.
+        description: "Permite usar o comando /skillreset para Domesticação."
     mcmmo.commands.skillreset.unarmed:
-        description: Permite usar o comando /skillreset para Combate Desarmado.
+        description: "Permite usar o comando /skillreset para Combate Desarmado."
     mcmmo.commands.skillreset.woodcutting:
-        description: Permite usar o comando /skillreset para Lenhador.
+        description: "Permite usar o comando /skillreset para Lenhador."
     mcmmo.commands.salvage:
-        description: Permite usar o comando /salvage.
+        description: "Permite usar o comando /salvage."
     mcmmo.commands.smelting:
-        description: Permite usar o comando /smelting.
+        description: "Permite usar o comando /smelting."
     mcmmo.commands.swords:
-        description: Permite usar o comando /swords.
+        description: "Permite usar o comando /swords."
     mcmmo.commands.taming:
-        description: Permite usar o comando /taming.
+        description: "Permite usar o comando /taming."
     mcmmo.commands.unarmed:
-        description: Permite usar o comando /unarmed.
+        description: "Permite usar o comando /unarmed."
     mcmmo.commands.woodcutting:
-        description: Permite usar o comando /woodcutting.
+        description: "Permite usar o comando /woodcutting."
     mcmmo.commands.xprate.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.commands.xprate.
+        description: "Inclui todas as permissões de mcmmo.commands.xprate."
         children:
             mcmmo.commands.xprate.all: true
     mcmmo.commands.xprate.all:
-        description: Inclui todas as permissões de mcmmo.commands.xprate.
+        description: "Inclui todas as permissões de mcmmo.commands.xprate."
         children:
             mcmmo.commands.xprate: true
             mcmmo.commands.xprate.reset: true
             mcmmo.commands.xprate.set: true
             mcmmo.commands.xprate.show: true
     mcmmo.commands.xprate:
-        description: Permite usar o comando /xprate.
+        description: "Permite usar o comando /xprate."
     mcmmo.commands.xprate.reset:
-        description: Permite usar o comando /xprate reset.
+        description: "Permite usar o comando /xprate reset."
     mcmmo.commands.xprate.set:
-        description: Permite acessar xprate command to control eventos de XP.
+        description: "Permite acessar xprate command to control eventos de XP."
     mcmmo.commands.xprate.show:
-        description: Permite acessar xprate command to view the current multiplicador de XP.
+        description: "Permite acessar xprate command to view the current multiplicador de XP."
     mcmmo.item.*:
         default: true
-        description: Inclui todas as permissões de itens do mcMMO.
+        description: "Inclui todas as permissões de itens do mcMMO."
         children:
             mcmmo.item.all: true
     mcmmo.item.all:
-        description: Inclui todas as permissões de itens do mcMMO.
+        description: "Inclui todas as permissões de itens do mcMMO."
         children:
             mcmmo.item.chimaerawing: true
     mcmmo.item.chimaerawing:
-        description: Permite usar o item Asa de Quimera.
+        description: "Permite usar o item Asa de Quimera."
     mcmmo.party.*:
         default: false
-        description: Inclui todas as permissões de grupos do mcMMO.
+        description: "Inclui todas as permissões de grupos do mcMMO."
         children:
             mcmmo.party.all: true
     mcmmo.party.all:
         default: false
-        description: Inclui todas as permissões de grupos do mcMMO.
+        description: "Inclui todas as permissões de grupos do mcMMO."
         children:
             mcmmo.party.friendlyfire: true
     mcmmo.party.friendlyfire:
         default: false
-        description: Permite dano entre membros do mesmo grupo quando o atacante e a vítima possuem esta permissão.
+        description: "Permite dano entre membros do mesmo grupo quando o atacante e a vítima possuem esta permissão."
     mcmmo.perks.*:
         default: false
-        description: Inclui todos os benefícios do mcMMO.
+        description: "Inclui todos os benefícios do mcMMO."
         children:
             mcmmo.perks.all: true
     mcmmo.perks.all:
         default: false
-        description: Inclui todos os benefícios do mcMMO.
+        description: "Inclui todos os benefícios do mcMMO."
         children:
             mcmmo.perks.bypass.salvageenchant: true
             mcmmo.perks.bypass.repairenchant: true
@@ -1457,71 +1457,71 @@ permissions:
             mcmmo.perks.xp.all: true
     mcmmo.perks.activationtime.*:
         default: false
-        description: Benefícios que aumentam o tempo de ativação, normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios que aumentam o tempo de ativação, normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.activationtime.all: true
     mcmmo.perks.activationtime.all:
         default: false
-        description: Benefícios que aumentam o tempo de ativação, normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios que aumentam o tempo de ativação, normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.activationtime.eightseconds: true
             mcmmo.perks.activationtime.fourseconds: true
             mcmmo.perks.activationtime.twelveseconds: true
     mcmmo.perks.bypass.*:
         default: false
-        description: Benefícios que ignoram determinados elementos aleatórios e garantem o sucesso.
+        description: "Benefícios que ignoram determinados elementos aleatórios e garantem o sucesso."
         children:
             mcmmo.perks.bypass.all: true
     mcmmo.perks.bypass.all:
         default: false
-        description: Benefícios que ignoram determinados elementos aleatórios e garantem o sucesso.
+        description: "Benefícios que ignoram determinados elementos aleatórios e garantem o sucesso."
         children:
             mcmmo.perks.bypass.repairenchant: true
             mcmmo.perks.bypass.salvageenchant: true
     mcmmo.perks.bypass.repairenchant:
         default: false
-        description: Garante reparos sem reduzir o nível dos encantamentos.
+        description: "Garante reparos sem reduzir o nível dos encantamentos."
     mcmmo.perks.bypass.salvageenchant:
         default: false
-        description: Garante que a recuperação retorne o melhor livro de encantamento permitido.
+        description: "Garante que a recuperação retorne o melhor livro de encantamento permitido."
     mcmmo.perks.activationtime.eightseconds:
         default: false
-        description: Aumenta o tempo de ativação em 8 segundos.
+        description: "Aumenta o tempo de ativação em 8 segundos."
     mcmmo.perks.activationtime.fourseconds:
         default: false
-        description: Aumenta o tempo de ativação em 4 segundos.
+        description: "Aumenta o tempo de ativação em 4 segundos."
     mcmmo.perks.activationtime.twelveseconds:
         default: false
-        description: Aumenta o tempo de ativação em 12 segundos.
+        description: "Aumenta o tempo de ativação em 12 segundos."
     mcmmo.perks.cooldowns.*:
         default: false
-        description: Benefícios que reduzem o tempo de recarga, normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios que reduzem o tempo de recarga, normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.cooldowns.all: true
     mcmmo.perks.cooldowns.all:
         default: false
-        description: Benefícios que reduzem o tempo de recarga, normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios que reduzem o tempo de recarga, normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.cooldowns.halved: true
             mcmmo.perks.cooldowns.quartered: true
             mcmmo.perks.cooldowns.thirded: true
     mcmmo.perks.cooldowns.halved:
         default: false
-        description: Reduz os tempos de recarga para 1/2 do valor original.
+        description: "Reduz os tempos de recarga para 1/2 do valor original."
     mcmmo.perks.cooldowns.quartered:
         default: false
-        description: Reduz os tempos de recarga para 1/4 do valor original.
+        description: "Reduz os tempos de recarga para 1/4 do valor original."
     mcmmo.perks.cooldowns.thirded:
         default: false
-        description: Reduz os tempos de recarga para 1/3 do valor original.
+        description: "Reduz os tempos de recarga para 1/3 do valor original."
     mcmmo.perks.lucky.*:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de all.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de all."
         children:
             mcmmo.perks.lucky.all: true
     mcmmo.perks.lucky.all:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de all.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de all."
         children:
             mcmmo.perks.lucky.acrobatics: true
             mcmmo.perks.lucky.alchemy: true
@@ -1544,69 +1544,69 @@ permissions:
             mcmmo.perks.lucky.tridents: true
     mcmmo.perks.lucky.acrobatics:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Acrobacia.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Acrobacia."
     mcmmo.perks.lucky.alchemy:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Alquimia.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Alquimia."
     mcmmo.perks.lucky.archery:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Arquearia.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Arquearia."
     mcmmo.perks.lucky.axes:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Machados.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Machados."
     mcmmo.perks.lucky.crossbows:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Bestas.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Bestas."
     mcmmo.perks.lucky.excavation:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Escavação.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Escavação."
     mcmmo.perks.lucky.fishing:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Pesca.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Pesca."
     mcmmo.perks.lucky.herbalism:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Herbalismo.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Herbalismo."
     mcmmo.perks.lucky.maces:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Mineração.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Mineração."
     mcmmo.perks.lucky.mining:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Mineração.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Mineração."
     mcmmo.perks.lucky.repair:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Reparação.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Reparação."
     mcmmo.perks.lucky.salvage:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Recuperação.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Recuperação."
     mcmmo.perks.lucky.spears:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Lanças.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Lanças."
     mcmmo.perks.lucky.smelting:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Fundição.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Fundição."
     mcmmo.perks.lucky.swords:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Espadas.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Espadas."
     mcmmo.perks.lucky.taming:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Domesticação.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Domesticação."
     mcmmo.perks.lucky.tridents:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Tridentes.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Tridentes."
     mcmmo.perks.lucky.unarmed:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Combate Desarmado.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Combate Desarmado."
     mcmmo.perks.lucky.woodcutting:
         default: false
-        description: Aumenta em 33,3% a chance de ativação das habilidades e perícias de Lenhador.
+        description: "Aumenta em 33,3% a chance de ativação das habilidades e perícias de Lenhador."
     mcmmo.perks.xp.*:
         default: false
-        description: Benefícios de XP normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios de XP normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.xp.all: true
     mcmmo.perks.xp.all:
         default: false
-        description: Benefícios de XP normalmente concedidos a apoiadores ou jogadores VIP.
+        description: "Benefícios de XP normalmente concedidos a apoiadores ou jogadores VIP."
         children:
             mcmmo.perks.xp.150percentboost.all: true
             mcmmo.perks.xp.50percentboost.all: true
@@ -1618,17 +1618,17 @@ permissions:
             mcmmo.perks.xp.triple.all: true
     mcmmo.perks.xp.150percentboost.*:
         default: false
-        description: Multiplica o XP recebido por 2.5.
+        description: "Multiplica o XP recebido por 2.5."
         children:
             mcmmo.perks.xp.150percentboost.all: true
     mcmmo.perks.xp.150percentboost:
         default: false
-        description: Multiplica o XP recebido por 2.5.
+        description: "Multiplica o XP recebido por 2.5."
         children:
             mcmmo.perks.xp.150percentboost.all: true
     mcmmo.perks.xp.150percentboost.all:
         default: false
-        description: Multiplica o XP recebido por 2.5.
+        description: "Multiplica o XP recebido por 2.5."
         children:
             mcmmo.perks.xp.150percentboost.acrobatics: true
             mcmmo.perks.xp.150percentboost.alchemy: true
@@ -1650,71 +1650,71 @@ permissions:
             mcmmo.perks.xp.150percentboost.woodcutting: true
     mcmmo.perks.xp.150percentboost.acrobatics:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 2.5.
+        description: "Multiplica o XP recebido em Acrobacia por 2.5."
     mcmmo.perks.xp.150percentboost.alchemy:
         default: false
-        description: Multiplica o XP recebido em Alquimia por 2.5.
+        description: "Multiplica o XP recebido em Alquimia por 2.5."
     mcmmo.perks.xp.150percentboost.archery:
         default: false
-        description: Multiplica o XP recebido em Arquearia por 2.5.
+        description: "Multiplica o XP recebido em Arquearia por 2.5."
     mcmmo.perks.xp.150percentboost.axes:
         default: false
-        description: Multiplica o XP recebido em Machados por 2.5.
+        description: "Multiplica o XP recebido em Machados por 2.5."
     mcmmo.perks.xp.150percentboost.crossbows:
         default: false
-        description: Multiplica o XP recebido em Bestas por 2.5.
+        description: "Multiplica o XP recebido em Bestas por 2.5."
     mcmmo.perks.xp.150percentboost.excavation:
         default: false
-        description: Multiplica o XP recebido em Escavação por 2.5.
+        description: "Multiplica o XP recebido em Escavação por 2.5."
     mcmmo.perks.xp.150percentboost.fishing:
         default: false
-        description: Multiplica o XP recebido em Pesca por 2.5.
+        description: "Multiplica o XP recebido em Pesca por 2.5."
     mcmmo.perks.xp.150percentboost.herbalism:
         default: false
-        description: Multiplica o XP recebido em Herbalismo por 2.5.
+        description: "Multiplica o XP recebido em Herbalismo por 2.5."
     mcmmo.perks.xp.150percentboost.maces:
         default: false
-        description: Multiplica o XP recebido em Maças por 2.5.
+        description: "Multiplica o XP recebido em Maças por 2.5."
     mcmmo.perks.xp.150percentboost.mining:
         default: false
-        description: Multiplica o XP recebido em Mineração por 2.5.
+        description: "Multiplica o XP recebido em Mineração por 2.5."
     mcmmo.perks.xp.150percentboost.repair:
         default: false
-        description: Multiplica o XP recebido em Reparação por 2.5.
+        description: "Multiplica o XP recebido em Reparação por 2.5."
     mcmmo.perks.xp.150percentboost.smelting:
         default: false
-        description: Multiplica o XP recebido em Fundição por 2.5.
+        description: "Multiplica o XP recebido em Fundição por 2.5."
     mcmmo.perks.xp.150percentboost.spears:
         default: false
-        description: Multiplica o XP recebido em Lanças por 2.5.
+        description: "Multiplica o XP recebido em Lanças por 2.5."
     mcmmo.perks.xp.150percentboost.swords:
         default: false
-        description: Multiplica o XP recebido em Espadas por 2.5.
+        description: "Multiplica o XP recebido em Espadas por 2.5."
     mcmmo.perks.xp.150percentboost.taming:
         default: false
-        description: Multiplica o XP recebido em Domesticação por 2.5.
+        description: "Multiplica o XP recebido em Domesticação por 2.5."
     mcmmo.perks.xp.150percentboost.tridents:
         default: false
-        description: Multiplica o XP recebido em Tridentes por 2.5.
+        description: "Multiplica o XP recebido em Tridentes por 2.5."
     mcmmo.perks.xp.150percentboost.unarmed:
         default: false
-        description: Multiplica o XP recebido em Combate Desarmado por 2.5.
+        description: "Multiplica o XP recebido em Combate Desarmado por 2.5."
     mcmmo.perks.xp.150percentboost.woodcutting:
         default: false
-        description: Multiplica o XP recebido em Lenhador por 2.5.
+        description: "Multiplica o XP recebido em Lenhador por 2.5."
     mcmmo.perks.xp.50percentboost.*:
         default: false
-        description: Multiplica o XP recebido por 1.5.
+        description: "Multiplica o XP recebido por 1.5."
         children:
             mcmmo.perks.xp.50percentboost.all: true
     mcmmo.perks.xp.50percentboost:
         default: false
-        description: Multiplica o XP recebido por 1.5.
+        description: "Multiplica o XP recebido por 1.5."
         children:
             mcmmo.perks.xp.50percentboost.all: true
     mcmmo.perks.xp.50percentboost.all:
         default: false
-        description: Multiplica o XP recebido por 1.5.
+        description: "Multiplica o XP recebido por 1.5."
         children:
             mcmmo.perks.xp.50percentboost.acrobatics: true
             mcmmo.perks.xp.50percentboost.alchemy: true
@@ -1736,71 +1736,71 @@ permissions:
             mcmmo.perks.xp.50percentboost.woodcutting: true
     mcmmo.perks.xp.50percentboost.acrobatics:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.5.
+        description: "Multiplica o XP recebido em Acrobacia por 1.5."
     mcmmo.perks.xp.50percentboost.alchemy:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.5.
+        description: "Multiplica o XP recebido em Acrobacia por 1.5."
     mcmmo.perks.xp.50percentboost.archery:
         default: false
-        description: Multiplica o XP recebido em Arquearia por 1.5.
+        description: "Multiplica o XP recebido em Arquearia por 1.5."
     mcmmo.perks.xp.50percentboost.axes:
         default: false
-        description: Multiplica o XP recebido em Machados por 1.5.
+        description: "Multiplica o XP recebido em Machados por 1.5."
     mcmmo.perks.xp.50percentboost.crossbows:
         default: false
-        description: Multiplica o XP recebido em Bestas por 1.5.
+        description: "Multiplica o XP recebido em Bestas por 1.5."
     mcmmo.perks.xp.50percentboost.excavation:
         default: false
-        description: Multiplica o XP recebido em Escavação por 1.5.
+        description: "Multiplica o XP recebido em Escavação por 1.5."
     mcmmo.perks.xp.50percentboost.fishing:
         default: false
-        description: Multiplica o XP recebido em Pesca por 1.5.
+        description: "Multiplica o XP recebido em Pesca por 1.5."
     mcmmo.perks.xp.50percentboost.herbalism:
         default: false
-        description: Multiplica o XP recebido em Herbalismo por 1.5.
+        description: "Multiplica o XP recebido em Herbalismo por 1.5."
     mcmmo.perks.xp.50percentboost.maces:
         default: false
-        description: Multiplica o XP recebido em Maças por 1.5.
+        description: "Multiplica o XP recebido em Maças por 1.5."
     mcmmo.perks.xp.50percentboost.mining:
         default: false
-        description: Multiplica o XP recebido em Mineração por 1.5.
+        description: "Multiplica o XP recebido em Mineração por 1.5."
     mcmmo.perks.xp.50percentboost.repair:
         default: false
-        description: Multiplica o XP recebido em Reparação por 1.5.
+        description: "Multiplica o XP recebido em Reparação por 1.5."
     mcmmo.perks.xp.50percentboost.spears:
         default: false
-        description: Multiplica o XP recebido em Lanças por 1.5.
+        description: "Multiplica o XP recebido em Lanças por 1.5."
     mcmmo.perks.xp.50percentboost.smelting:
         default: false
-        description: Multiplica o XP recebido em Fundição por 1.5.
+        description: "Multiplica o XP recebido em Fundição por 1.5."
     mcmmo.perks.xp.50percentboost.swords:
         default: false
-        description: Multiplica o XP recebido em Espadas por 1.5.
+        description: "Multiplica o XP recebido em Espadas por 1.5."
     mcmmo.perks.xp.50percentboost.taming:
         default: false
-        description: Multiplica o XP recebido em Domesticação por 1.5.
+        description: "Multiplica o XP recebido em Domesticação por 1.5."
     mcmmo.perks.xp.50percentboost.tridents:
         default: false
-        description: Multiplica o XP recebido em Tridentes por 1.5.
+        description: "Multiplica o XP recebido em Tridentes por 1.5."
     mcmmo.perks.xp.50percentboost.unarmed:
         default: false
-        description: Multiplica o XP recebido em Combate Desarmado por 1.5.
+        description: "Multiplica o XP recebido em Combate Desarmado por 1.5."
     mcmmo.perks.xp.50percentboost.woodcutting:
         default: false
-        description: Multiplica o XP recebido em Lenhador por 1.5.
+        description: "Multiplica o XP recebido em Lenhador por 1.5."
     mcmmo.perks.xp.25percentboost.*:
         default: false
-        description: Multiplica o XP recebido por 1.25.
+        description: "Multiplica o XP recebido por 1.25."
         children:
             mcmmo.perks.xp.25percentboost.all: true
     mcmmo.perks.xp.25percentboost:
         default: false
-        description: Multiplica o XP recebido por 1.25.
+        description: "Multiplica o XP recebido por 1.25."
         children:
             mcmmo.perks.xp.25percentboost.all: true
     mcmmo.perks.xp.25percentboost.all:
         default: false
-        description: Multiplica o XP recebido por 1.25.
+        description: "Multiplica o XP recebido por 1.25."
         children:
             mcmmo.perks.xp.25percentboost.acrobatics: true
             mcmmo.perks.xp.25percentboost.alchemy: true
@@ -1822,71 +1822,71 @@ permissions:
             mcmmo.perks.xp.25percentboost.woodcutting: true
     mcmmo.perks.xp.25percentboost.acrobatics:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.25.
+        description: "Multiplica o XP recebido em Acrobacia por 1.25."
     mcmmo.perks.xp.25percentboost.alchemy:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.25.
+        description: "Multiplica o XP recebido em Acrobacia por 1.25."
     mcmmo.perks.xp.25percentboost.archery:
         default: false
-        description: Multiplica o XP recebido em Arquearia por 1.25.
+        description: "Multiplica o XP recebido em Arquearia por 1.25."
     mcmmo.perks.xp.25percentboost.axes:
         default: false
-        description: Multiplica o XP recebido em Machados por 1.25.
+        description: "Multiplica o XP recebido em Machados por 1.25."
     mcmmo.perks.xp.25percentboost.crossbows:
         default: false
-        description: Multiplica o XP recebido em Bestas por 1.25.
+        description: "Multiplica o XP recebido em Bestas por 1.25."
     mcmmo.perks.xp.25percentboost.excavation:
         default: false
-        description: Multiplica o XP recebido em Escavação por 1.25.
+        description: "Multiplica o XP recebido em Escavação por 1.25."
     mcmmo.perks.xp.25percentboost.fishing:
         default: false
-        description: Multiplica o XP recebido em Pesca por 1.25.
+        description: "Multiplica o XP recebido em Pesca por 1.25."
     mcmmo.perks.xp.25percentboost.herbalism:
         default: false
-        description: Multiplica o XP recebido em Herbalismo por 1.25.
+        description: "Multiplica o XP recebido em Herbalismo por 1.25."
     mcmmo.perks.xp.25percentboost.maces:
         default: false
-        description: Multiplica o XP recebido em Maças por 1.25.
+        description: "Multiplica o XP recebido em Maças por 1.25."
     mcmmo.perks.xp.25percentboost.mining:
         default: false
-        description: Multiplica o XP recebido em Mineração por 1.25.
+        description: "Multiplica o XP recebido em Mineração por 1.25."
     mcmmo.perks.xp.25percentboost.repair:
         default: false
-        description: Multiplica o XP recebido em Reparação por 1.25.
+        description: "Multiplica o XP recebido em Reparação por 1.25."
     mcmmo.perks.xp.25percentboost.smelting:
         default: false
-        description: Multiplica o XP recebido em Fundição por 1.25.
+        description: "Multiplica o XP recebido em Fundição por 1.25."
     mcmmo.perks.xp.25percentboost.spears:
         default: false
-        description: Multiplica o XP recebido em Lanças por 1.25.
+        description: "Multiplica o XP recebido em Lanças por 1.25."
     mcmmo.perks.xp.25percentboost.swords:
         default: false
-        description: Multiplica o XP recebido em Espadas por 1.25.
+        description: "Multiplica o XP recebido em Espadas por 1.25."
     mcmmo.perks.xp.25percentboost.taming:
         default: false
-        description: Multiplica o XP recebido em Domesticação por 1.25.
+        description: "Multiplica o XP recebido em Domesticação por 1.25."
     mcmmo.perks.xp.25percentboost.tridents:
         default: false
-        description: Multiplica o XP recebido em Tridentes por 1.25.
+        description: "Multiplica o XP recebido em Tridentes por 1.25."
     mcmmo.perks.xp.25percentboost.unarmed:
         default: false
-        description: Multiplica o XP recebido em Combate Desarmado por 1.25.
+        description: "Multiplica o XP recebido em Combate Desarmado por 1.25."
     mcmmo.perks.xp.25percentboost.woodcutting:
         default: false
-        description: Multiplica o XP recebido em Lenhador por 1.25.
+        description: "Multiplica o XP recebido em Lenhador por 1.25."
     mcmmo.perks.xp.10percentboost.*:
         default: false
-        description: Multiplica o XP recebido por 1.1.
+        description: "Multiplica o XP recebido por 1.1."
         children:
             mcmmo.perks.xp.10percentboost.all: true
     mcmmo.perks.xp.10percentboost:
         default: false
-        description: Multiplica o XP recebido por 1.1.
+        description: "Multiplica o XP recebido por 1.1."
         children:
             mcmmo.perks.xp.10percentboost.all: true
     mcmmo.perks.xp.10percentboost.all:
         default: false
-        description: Multiplica o XP recebido por 1.1.
+        description: "Multiplica o XP recebido por 1.1."
         children:
             mcmmo.perks.xp.10percentboost.acrobatics: true
             mcmmo.perks.xp.10percentboost.alchemy: true
@@ -1908,71 +1908,71 @@ permissions:
             mcmmo.perks.xp.10percentboost.woodcutting: true
     mcmmo.perks.xp.10percentboost.acrobatics:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.1.
+        description: "Multiplica o XP recebido em Acrobacia por 1.1."
     mcmmo.perks.xp.10percentboost.alchemy:
         default: false
-        description: Multiplica o XP recebido em Acrobacia por 1.1.
+        description: "Multiplica o XP recebido em Acrobacia por 1.1."
     mcmmo.perks.xp.10percentboost.archery:
         default: false
-        description: Multiplica o XP recebido em Arquearia por 1.1.
+        description: "Multiplica o XP recebido em Arquearia por 1.1."
     mcmmo.perks.xp.10percentboost.axes:
         default: false
-        description: Multiplica o XP recebido em Machados por 1.1.
+        description: "Multiplica o XP recebido em Machados por 1.1."
     mcmmo.perks.xp.10percentboost.crossbows:
         default: false
-        description: Multiplica o XP recebido em Bestas por 1.1.
+        description: "Multiplica o XP recebido em Bestas por 1.1."
     mcmmo.perks.xp.10percentboost.excavation:
         default: false
-        description: Multiplica o XP recebido em Escavação por 1.1.
+        description: "Multiplica o XP recebido em Escavação por 1.1."
     mcmmo.perks.xp.10percentboost.fishing:
         default: false
-        description: Multiplica o XP recebido em Pesca por 1.1.
+        description: "Multiplica o XP recebido em Pesca por 1.1."
     mcmmo.perks.xp.10percentboost.herbalism:
         default: false
-        description: Multiplica o XP recebido em Herbalismo por 1.1.
+        description: "Multiplica o XP recebido em Herbalismo por 1.1."
     mcmmo.perks.xp.10percentboost.maces:
         default: false
-        description: Multiplica o XP recebido em Maças por 1.1.
+        description: "Multiplica o XP recebido em Maças por 1.1."
     mcmmo.perks.xp.10percentboost.mining:
         default: false
-        description: Multiplica o XP recebido em Mineração por 1.1.
+        description: "Multiplica o XP recebido em Mineração por 1.1."
     mcmmo.perks.xp.10percentboost.repair:
         default: false
-        description: Multiplica o XP recebido em Reparação por 1.1.
+        description: "Multiplica o XP recebido em Reparação por 1.1."
     mcmmo.perks.xp.10percentboost.spears:
         default: false
-        description: Multiplica o XP recebido em Lanças por 1.1.
+        description: "Multiplica o XP recebido em Lanças por 1.1."
     mcmmo.perks.xp.10percentboost.smelting:
         default: false
-        description: Multiplica o XP recebido em Fundição por 1.1.
+        description: "Multiplica o XP recebido em Fundição por 1.1."
     mcmmo.perks.xp.10percentboost.swords:
         default: false
-        description: Multiplica o XP recebido em Espadas por 1.1.
+        description: "Multiplica o XP recebido em Espadas por 1.1."
     mcmmo.perks.xp.10percentboost.taming:
         default: false
-        description: Multiplica o XP recebido em Domesticação por 1.1.
+        description: "Multiplica o XP recebido em Domesticação por 1.1."
     mcmmo.perks.xp.10percentboost.tridents:
         default: false
-        description: Multiplica o XP recebido em Tridentes por 1.1.
+        description: "Multiplica o XP recebido em Tridentes por 1.1."
     mcmmo.perks.xp.10percentboost.unarmed:
         default: false
-        description: Multiplica o XP recebido em Combate Desarmado por 1.1.
+        description: "Multiplica o XP recebido em Combate Desarmado por 1.1."
     mcmmo.perks.xp.10percentboost.woodcutting:
         default: false
-        description: Multiplica o XP recebido em Lenhador por 1.1.
+        description: "Multiplica o XP recebido em Lenhador por 1.1."
     mcmmo.perks.xp.customboost.*:
         default: false
-        description: Multiplica o XP recebido pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido pelo bônus definido na configuração de experiência."
         children:
             mcmmo.perks.xp.customboost.all: true
     mcmmo.perks.xp.customboost:
         default: false
-        description: Multiplica o XP recebido pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido pelo bônus definido na configuração de experiência."
         children:
             mcmmo.perks.xp.customboost.all: true
     mcmmo.perks.xp.customboost.all:
         default: false
-        description: Multiplica o XP recebido pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido pelo bônus definido na configuração de experiência."
         children:
             mcmmo.perks.xp.customboost.acrobatics: true
             mcmmo.perks.xp.customboost.alchemy: true
@@ -1994,71 +1994,71 @@ permissions:
             mcmmo.perks.xp.customboost.woodcutting: true
     mcmmo.perks.xp.customboost.acrobatics:
         default: false
-        description: Multiplica o XP recebido em Acrobacia pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Acrobacia pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.alchemy:
         default: false
-        description: Multiplica o XP recebido em Acrobacia pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Acrobacia pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.archery:
         default: false
-        description: Multiplica o XP recebido em Arquearia pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Arquearia pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.axes:
         default: false
-        description: Multiplica o XP recebido em Machados pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Machados pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.crossbows:
         default: false
-        description: Multiplica o XP recebido em Bestas pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Bestas pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.excavation:
         default: false
-        description: Multiplica o XP recebido em Escavação pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Escavação pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.fishing:
         default: false
-        description: Multiplica o XP recebido em Pesca pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Pesca pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.herbalism:
         default: false
-        description: Multiplica o XP recebido em Herbalismo pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Herbalismo pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.maces:
         default: false
-        description: Multiplica o XP recebido em Maças pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Maças pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.mining:
         default: false
-        description: Multiplica o XP recebido em Mineração pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Mineração pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.repair:
         default: false
-        description: Multiplica o XP recebido em Reparação pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Reparação pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.spears:
         default: false
-        description: Multiplica o XP recebido em Fundição pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Fundição pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.smelting:
         default: false
-        description: Multiplica o XP recebido em Fundição pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Fundição pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.swords:
         default: false
-        description: Multiplica o XP recebido em Espadas pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Espadas pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.taming:
         default: false
-        description: Multiplica o XP recebido em Domesticação pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Domesticação pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.tridents:
         default: false
-        description: Multiplica o XP recebido em Tridentes pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Tridentes pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.unarmed:
         default: false
-        description: Multiplica o XP recebido em Combate Desarmado pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Combate Desarmado pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.customboost.woodcutting:
         default: false
-        description: Multiplica o XP recebido em Lenhador pelo bônus definido na configuração de experiência.
+        description: "Multiplica o XP recebido em Lenhador pelo bônus definido na configuração de experiência."
     mcmmo.perks.xp.double.*:
         default: false
-        description: Dobra o XP recebido.
+        description: "Dobra o XP recebido."
         children:
             mcmmo.perks.xp.double.all: true
     mcmmo.perks.xp.double:
         default: false
-        description: Dobra o XP recebido.
+        description: "Dobra o XP recebido."
         children:
             mcmmo.perks.xp.double.all: true
     mcmmo.perks.xp.double.all:
         default: false
-        description: Dobra o XP recebido.
+        description: "Dobra o XP recebido."
         children:
             mcmmo.perks.xp.double.acrobatics: true
             mcmmo.perks.xp.double.alchemy: true
@@ -2080,71 +2080,71 @@ permissions:
             mcmmo.perks.xp.double.woodcutting: true
     mcmmo.perks.xp.double.acrobatics:
         default: false
-        description: Dobra o XP recebido em Acrobacia.
+        description: "Dobra o XP recebido em Acrobacia."
     mcmmo.perks.xp.double.alchemy:
         default: false
-        description: Dobra o XP recebido em Alquimia.
+        description: "Dobra o XP recebido em Alquimia."
     mcmmo.perks.xp.double.archery:
         default: false
-        description: Dobra o XP recebido em Arquearia.
+        description: "Dobra o XP recebido em Arquearia."
     mcmmo.perks.xp.double.axes:
         default: false
-        description: Dobra o XP recebido em Machados.
+        description: "Dobra o XP recebido em Machados."
     mcmmo.perks.xp.double.crossbows:
         default: false
-        description: Dobra o XP recebido em Bestas.
+        description: "Dobra o XP recebido em Bestas."
     mcmmo.perks.xp.double.excavation:
         default: false
-        description: Dobra o XP recebido em Escavação.
+        description: "Dobra o XP recebido em Escavação."
     mcmmo.perks.xp.double.fishing:
         default: false
-        description: Dobra o XP recebido em Pesca.
+        description: "Dobra o XP recebido em Pesca."
     mcmmo.perks.xp.double.herbalism:
         default: false
-        description: Dobra o XP recebido em Herbalismo.
+        description: "Dobra o XP recebido em Herbalismo."
     mcmmo.perks.xp.double.maces:
         default: false
-        description: Dobra o XP recebido em Maças.
+        description: "Dobra o XP recebido em Maças."
     mcmmo.perks.xp.double.mining:
         default: false
-        description: Dobra o XP recebido em Mineração.
+        description: "Dobra o XP recebido em Mineração."
     mcmmo.perks.xp.double.repair:
         default: false
-        description: Dobra o XP recebido em Reparação.
+        description: "Dobra o XP recebido em Reparação."
     mcmmo.perks.xp.double.spears:
         default: false
-        description: Dobra o XP recebido em Fundição.
+        description: "Dobra o XP recebido em Fundição."
     mcmmo.perks.xp.double.smelting:
         default: false
-        description: Dobra o XP recebido em Fundição.
+        description: "Dobra o XP recebido em Fundição."
     mcmmo.perks.xp.double.swords:
         default: false
-        description: Dobra o XP recebido em Espadas.
+        description: "Dobra o XP recebido em Espadas."
     mcmmo.perks.xp.double.taming:
         default: false
-        description: Dobra o XP recebido em Domesticação.
+        description: "Dobra o XP recebido em Domesticação."
     mcmmo.perks.xp.double.tridents:
         default: false
-        description: Dobra o XP recebido em Tridentes.
+        description: "Dobra o XP recebido em Tridentes."
     mcmmo.perks.xp.double.unarmed:
         default: false
-        description: Dobra o XP recebido em Combate Desarmado.
+        description: "Dobra o XP recebido em Combate Desarmado."
     mcmmo.perks.xp.double.woodcutting:
         default: false
-        description: Dobra o XP recebido em Lenhador.
+        description: "Dobra o XP recebido em Lenhador."
     mcmmo.perks.xp.quadruple.*:
         default: false
-        description: Quadruplica o XP recebido.
+        description: "Quadruplica o XP recebido."
         children:
             mcmmo.perks.xp.quadruple.all: true
     mcmmo.perks.xp.quadruple:
         default: false
-        description: Quadruplica o XP recebido.
+        description: "Quadruplica o XP recebido."
         children:
             mcmmo.perks.xp.quadruple.all: true
     mcmmo.perks.xp.quadruple.all:
         default: false
-        description: Quadruplica o XP recebido.
+        description: "Quadruplica o XP recebido."
         children:
             mcmmo.perks.xp.quadruple.acrobatics: true
             mcmmo.perks.xp.quadruple.alchemy: true
@@ -2166,71 +2166,71 @@ permissions:
             mcmmo.perks.xp.quadruple.woodcutting: true
     mcmmo.perks.xp.quadruple.acrobatics:
         default: false
-        description: Quadruplica o XP recebido em Acrobacia.
+        description: "Quadruplica o XP recebido em Acrobacia."
     mcmmo.perks.xp.quadruple.alchemy:
         default: false
-        description: Quadruplica o XP recebido em Alquimia.
+        description: "Quadruplica o XP recebido em Alquimia."
     mcmmo.perks.xp.quadruple.archery:
         default: false
-        description: Quadruplica o XP recebido em Arquearia.
+        description: "Quadruplica o XP recebido em Arquearia."
     mcmmo.perks.xp.quadruple.axes:
         default: false
-        description: Quadruplica o XP recebido em Machados.
+        description: "Quadruplica o XP recebido em Machados."
     mcmmo.perks.xp.quadruple.crossbows:
         default: false
-        description: Quadruplica o XP recebido em Bestas.
+        description: "Quadruplica o XP recebido em Bestas."
     mcmmo.perks.xp.quadruple.excavation:
         default: false
-        description: Quadruplica o XP recebido em Escavação.
+        description: "Quadruplica o XP recebido em Escavação."
     mcmmo.perks.xp.quadruple.fishing:
         default: false
-        description: Quadruplica o XP recebido em Pesca.
+        description: "Quadruplica o XP recebido em Pesca."
     mcmmo.perks.xp.quadruple.herbalism:
         default: false
-        description: Quadruplica o XP recebido em Herbalismo.
+        description: "Quadruplica o XP recebido em Herbalismo."
     mcmmo.perks.xp.quadruple.maces:
         default: false
-        description: Quadruplica o XP recebido em Maças.
+        description: "Quadruplica o XP recebido em Maças."
     mcmmo.perks.xp.quadruple.mining:
         default: false
-        description: Quadruplica o XP recebido em Mineração.
+        description: "Quadruplica o XP recebido em Mineração."
     mcmmo.perks.xp.quadruple.repair:
         default: false
-        description: Quadruplica o XP recebido em Reparação.
+        description: "Quadruplica o XP recebido em Reparação."
     mcmmo.perks.xp.quadruple.smelting:
         default: false
-        description: Quadruplica o XP recebido em Fundição.
+        description: "Quadruplica o XP recebido em Fundição."
     mcmmo.perks.xp.quadruple.spears:
         default: false
-        description: Quadruplica o XP recebido em Lanças.
+        description: "Quadruplica o XP recebido em Lanças."
     mcmmo.perks.xp.quadruple.swords:
         default: false
-        description: Quadruplica o XP recebido em Espadas.
+        description: "Quadruplica o XP recebido em Espadas."
     mcmmo.perks.xp.quadruple.taming:
         default: false
-        description: Quadruplica o XP recebido em Domesticação.
+        description: "Quadruplica o XP recebido em Domesticação."
     mcmmo.perks.xp.quadruple.tridents:
         default: false
-        description: Quadruplica o XP recebido em Tridentes.
+        description: "Quadruplica o XP recebido em Tridentes."
     mcmmo.perks.xp.quadruple.unarmed:
         default: false
-        description: Quadruplica o XP recebido em Combate Desarmado.
+        description: "Quadruplica o XP recebido em Combate Desarmado."
     mcmmo.perks.xp.quadruple.woodcutting:
         default: false
-        description: Quadruplica o XP recebido em Lenhador.
+        description: "Quadruplica o XP recebido em Lenhador."
     mcmmo.perks.xp.triple.*:
         default: false
-        description: Triplica o XP recebido.
+        description: "Triplica o XP recebido."
         children:
             mcmmo.perks.xp.triple.all: true
     mcmmo.perks.xp.triple:
         default: false
-        description: Triplica o XP recebido.
+        description: "Triplica o XP recebido."
         children:
             mcmmo.perks.xp.triple.all: true
     mcmmo.perks.xp.triple.all:
         default: false
-        description: Triplica o XP recebido.
+        description: "Triplica o XP recebido."
         children:
             mcmmo.perks.xp.triple.acrobatics: true
             mcmmo.perks.xp.triple.alchemy: true
@@ -2252,71 +2252,71 @@ permissions:
             mcmmo.perks.xp.triple.woodcutting: true
     mcmmo.perks.xp.triple.acrobatics:
         default: false
-        description: Triplica o XP recebido em Acrobacia.
+        description: "Triplica o XP recebido em Acrobacia."
     mcmmo.perks.xp.triple.alchemy:
         default: false
-        description: Triplica o XP recebido em Acrobacia.
+        description: "Triplica o XP recebido em Acrobacia."
     mcmmo.perks.xp.triple.archery:
         default: false
-        description: Triplica o XP recebido em Arquearia.
+        description: "Triplica o XP recebido em Arquearia."
     mcmmo.perks.xp.triple.axes:
         default: false
-        description: Triplica o XP recebido em Machados.
+        description: "Triplica o XP recebido em Machados."
     mcmmo.perks.xp.triple.crossbows:
         default: false
-        description: Triplica o XP recebido em Bestas.
+        description: "Triplica o XP recebido em Bestas."
     mcmmo.perks.xp.triple.excavation:
         default: false
-        description: Triplica o XP recebido em Escavação.
+        description: "Triplica o XP recebido em Escavação."
     mcmmo.perks.xp.triple.fishing:
         default: false
-        description: Triplica o XP recebido em Pesca.
+        description: "Triplica o XP recebido em Pesca."
     mcmmo.perks.xp.triple.herbalism:
         default: false
-        description: Triplica o XP recebido em Herbalismo.
+        description: "Triplica o XP recebido em Herbalismo."
     mcmmo.perks.xp.triple.maces:
         default: false
-        description: Triplica o XP recebido em Maças.
+        description: "Triplica o XP recebido em Maças."
     mcmmo.perks.xp.triple.mining:
         default: false
-        description: Triplica o XP recebido em Mineração.
+        description: "Triplica o XP recebido em Mineração."
     mcmmo.perks.xp.triple.repair:
         default: false
-        description: Triplica o XP recebido em Reparação.
+        description: "Triplica o XP recebido em Reparação."
     mcmmo.perks.xp.triple.smelting:
         default: false
-        description: Triplica o XP recebido em Fundição.
+        description: "Triplica o XP recebido em Fundição."
     mcmmo.perks.xp.triple.spears:
         default: false
-        description: Triplica o XP recebido em Lanças.
+        description: "Triplica o XP recebido em Lanças."
     mcmmo.perks.xp.triple.swords:
         default: false
-        description: Triplica o XP recebido em Espadas.
+        description: "Triplica o XP recebido em Espadas."
     mcmmo.perks.xp.triple.taming:
         default: false
-        description: Triplica o XP recebido em Domesticação.
+        description: "Triplica o XP recebido em Domesticação."
     mcmmo.perks.xp.triple.tridents:
         default: false
-        description: Triplica o XP recebido em Tridentes.
+        description: "Triplica o XP recebido em Tridentes."
     mcmmo.perks.xp.triple.unarmed:
         default: false
-        description: Triplica o XP recebido em Combate Desarmado.
+        description: "Triplica o XP recebido em Combate Desarmado."
     mcmmo.perks.xp.triple.woodcutting:
         default: false
-        description: Triplica o XP recebido em Lenhador.
+        description: "Triplica o XP recebido em Lenhador."
     mcmmo.skillreset:
         default: false
-        description: Permite redefinir os níveis das habilidades.
+        description: "Permite redefinir os níveis das habilidades."
         children:
             mcmmo.commands.skillreset.all: true
             mcmmo.commands.skillreset.others.all: true
     mcmmo.skills.*:
         default: false
-        description: Inclui todas as permissões de mcmmo.skills.
+        description: "Inclui todas as permissões de mcmmo.skills."
         children:
             mcmmo.skills.all: true
     mcmmo.skills.all:
-        description: Inclui todas as permissões de mcmmo.skills.
+        description: "Inclui todas as permissões de mcmmo.skills."
         children:
             mcmmo.skills.acrobatics: true
             mcmmo.skills.alchemy: true
@@ -2338,100 +2338,100 @@ permissions:
             mcmmo.skills.crossbows: true
             mcmmo.skills.tridents: true
     mcmmo.skills.acrobatics:
-        description: Permite acessar a habilidade Acrobacia.
+        description: "Permite acessar a habilidade Acrobacia."
         children:
             mcmmo.ability.acrobatics.all: true
             mcmmo.commands.acrobatics: true
     mcmmo.skills.alchemy:
-        description: Permite acessar a habilidade Alquimia.
+        description: "Permite acessar a habilidade Alquimia."
         children:
             mcmmo.ability.alchemy.all: true
             mcmmo.commands.alchemy: true
     mcmmo.skills.archery:
-        description: Permite acessar a habilidade Arquearia.
+        description: "Permite acessar a habilidade Arquearia."
         children:
             mcmmo.ability.archery.all: true
             mcmmo.commands.archery: true
     mcmmo.skills.axes:
-        description: Permite acessar a habilidade Machados.
+        description: "Permite acessar a habilidade Machados."
         children:
             mcmmo.ability.axes.all: true
             mcmmo.commands.axes: true
     mcmmo.skills.crossbows:
-        description: Permite acessar a habilidade Bestas.
+        description: "Permite acessar a habilidade Bestas."
         children:
             mcmmo.ability.crossbows.all: true
             mcmmo.commands.crossbows: true
     mcmmo.skills.excavation:
-        description: Permite acessar a habilidade Escavação.
+        description: "Permite acessar a habilidade Escavação."
         children:
             mcmmo.ability.excavation.all: true
             mcmmo.commands.excavation: true
     mcmmo.skills.fishing:
-        description: Permite acessar a habilidade Pesca.
+        description: "Permite acessar a habilidade Pesca."
         children:
             mcmmo.ability.fishing.all: true
             mcmmo.commands.fishing: true
     mcmmo.skills.herbalism:
-        description: Permite acessar a habilidade Herbalismo.
+        description: "Permite acessar a habilidade Herbalismo."
         children:
             mcmmo.ability.herbalism.all: true
             mcmmo.commands.herbalism: true
     mcmmo.skills.mining:
-        description: Permite acessar a habilidade Mineração.
+        description: "Permite acessar a habilidade Mineração."
         children:
             mcmmo.ability.mining.all: true
             mcmmo.commands.mining: true
     mcmmo.skills.repair:
-        description: Permite acessar a habilidade Reparação.
+        description: "Permite acessar a habilidade Reparação."
         children:
             mcmmo.ability.repair.all: true
             mcmmo.commands.repair: true
     mcmmo.skills.salvage:
-        description: Permite acessar a habilidade Recuperação.
+        description: "Permite acessar a habilidade Recuperação."
         children:
             mcmmo.ability.salvage.all: true
             mcmmo.commands.salvage: true
     mcmmo.skills.smelting:
-        description: Permite acessar a habilidade Fundição.
+        description: "Permite acessar a habilidade Fundição."
         children:
             mcmmo.ability.smelting.all: true
             mcmmo.commands.smelting: true
     mcmmo.skills.spears:
-        description: Permite acessar a habilidade Lanças.
+        description: "Permite acessar a habilidade Lanças."
         children:
             mcmmo.ability.spears.all: true
             mcmmo.commands.spears: true
     mcmmo.skills.swords:
-        description: Permite acessar a habilidade Espadas.
+        description: "Permite acessar a habilidade Espadas."
         children:
             mcmmo.ability.swords.all: true
             mcmmo.commands.swords: true
     mcmmo.skills.taming:
-        description: Permite acessar a habilidade Domesticação.
+        description: "Permite acessar a habilidade Domesticação."
         children:
             mcmmo.ability.taming.all: true
             mcmmo.commands.taming: true
     mcmmo.skills.maces:
-        description: Permite acessar a habilidade Maças.
+        description: "Permite acessar a habilidade Maças."
         children:
             mcmmo.ability.maces.all: true
             mcmmo.commands.maces: true
     mcmmo.skills.tridents:
-        description: Permite acessar a habilidade Tridentes.
+        description: "Permite acessar a habilidade Tridentes."
         children:
             mcmmo.ability.tridents.all: true
             mcmmo.commands.tridents: true
     mcmmo.skills.unarmed:
-        description: Permite acessar a habilidade Combate Desarmado.
+        description: "Permite acessar a habilidade Combate Desarmado."
         children:
             mcmmo.ability.unarmed.all: true
             mcmmo.commands.unarmed: true
     mcmmo.skills.woodcutting:
-        description: Permite acessar a habilidade Lenhador.
+        description: "Permite acessar a habilidade Lenhador."
         children:
             mcmmo.ability.woodcutting.all: true
             mcmmo.commands.woodcutting: true
     mcmmo.showversion:
         default: true
-        description: Exibe a versão do mcMMO no comando /mcmmo e na mensagem do dia do servidor.
+        description: "Exibe a versão do mcMMO no comando /mcmmo e na mensagem do dia do servidor."
